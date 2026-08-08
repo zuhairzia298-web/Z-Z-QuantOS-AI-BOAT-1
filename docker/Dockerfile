@@ -8,10 +8,13 @@ CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "3001"]
 
 FROM node:22-alpine AS frontend-build
 WORKDIR /app
+# Frontend is an npm workspace of the root package; use the root lockfile so
+# `npm ci` is reproducible (frontend/ has no lockfile of its own).
+COPY package*.json ./
 COPY frontend/package*.json ./frontend/
-RUN cd frontend && npm ci
+RUN npm ci --workspace=frontend
 COPY frontend/ ./frontend/
-RUN cd frontend && npm run build
+RUN npm run build -w frontend
 
 FROM backend AS runtime
 RUN apt-get update \
