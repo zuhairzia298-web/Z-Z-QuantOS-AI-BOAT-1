@@ -6,11 +6,11 @@
     "source": "market-providers",
     "target": "ohlc-store",
     "enabled": true,
-    "lastRun": 1786211604815,
+    "lastRun": 1786217247083,
     "status": "completed",
     "createdAt": "2026-08-07T14:48:35.483131+00:00",
-    "startedAt": 1786211601074,
-    "updatedAt": "2026-08-08T17:53:24.815973+00:00",
+    "startedAt": 1786217243481,
+    "updatedAt": "2026-08-08T19:27:27.083608+00:00",
     "lastResult": {
       "records": 530
     }

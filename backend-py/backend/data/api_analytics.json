@@ -14749,5 +14749,4136 @@
     "status": 200,
     "latencyMs": 356.62206799997875,
     "createdAt": "2026-08-08T17:50:42.640987+00:00"
+  },
+  {
+    "id": "a902d41a-7273-4909-8a45-d3929aff341d",
+    "timestamp": 1786214536446,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 343.57473299996855,
+    "createdAt": "2026-08-08T18:42:16.446863+00:00"
+  },
+  {
+    "id": "22e82dc1-087c-41a5-a996-20fa35c6139b",
+    "timestamp": 1786214538056,
+    "method": "GET",
+    "path": "/",
+    "status": 404,
+    "latencyMs": 198.32260499993026,
+    "createdAt": "2026-08-08T18:42:18.056308+00:00"
+  },
+  {
+    "id": "4f71015a-f170-4b4c-8d8f-6afe11cb4348",
+    "timestamp": 1786214539494,
+    "method": "GET",
+    "path": "/favicon.ico",
+    "status": 404,
+    "latencyMs": 215.26683799993407,
+    "createdAt": "2026-08-08T18:42:19.494636+00:00"
+  },
+  {
+    "id": "3befa3f1-ed0c-4475-bf23-8fca91bab214",
+    "timestamp": 1786214548217,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 188.50027700000282,
+    "createdAt": "2026-08-08T18:42:28.218020+00:00"
+  },
+  {
+    "id": "97e68713-c383-436c-b8ed-08d2ab2cfbf0",
+    "timestamp": 1786214548462,
+    "method": "GET",
+    "path": "/agents",
+    "status": 200,
+    "latencyMs": 176.13409899990984,
+    "createdAt": "2026-08-08T18:42:28.462389+00:00"
+  },
+  {
+    "id": "e955de4d-6b8b-46a8-9d3a-b34008259a92",
+    "timestamp": 1786214548770,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 234.84644999984994,
+    "createdAt": "2026-08-08T18:42:28.770384+00:00"
+  },
+  {
+    "id": "c485b77d-328d-4884-991c-a3b631c1f35a",
+    "timestamp": 1786214555916,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 1386.5437819999897,
+    "createdAt": "2026-08-08T18:42:35.916332+00:00"
+  },
+  {
+    "id": "f302deb3-49b8-46f3-86d9-c0915ad08a1a",
+    "timestamp": 1786214555957,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1426.6663640000843,
+    "createdAt": "2026-08-08T18:42:35.957491+00:00"
+  },
+  {
+    "id": "288c2b3c-e1c4-409e-985a-41eebe5b1f99",
+    "timestamp": 1786214556569,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 2046.0763019998467,
+    "createdAt": "2026-08-08T18:42:36.570001+00:00"
+  },
+  {
+    "id": "687a4e03-dca5-473e-8562-a9bee6d91b24",
+    "timestamp": 1786214556614,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2083.2532519998495,
+    "createdAt": "2026-08-08T18:42:36.614314+00:00"
+  },
+  {
+    "id": "4635b6ef-414c-4476-baa6-747c86ef9f32",
+    "timestamp": 1786214556659,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2127.9367089998686,
+    "createdAt": "2026-08-08T18:42:36.659177+00:00"
+  },
+  {
+    "id": "956b2da4-8c9c-4eb3-86e9-ba1ec3de61d1",
+    "timestamp": 1786214556698,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2149.8469800001203,
+    "createdAt": "2026-08-08T18:42:36.698393+00:00"
+  },
+  {
+    "id": "755d2af5-3b1b-47c4-b1a5-207229ae6fd7",
+    "timestamp": 1786214556922,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2391.9862200000352,
+    "createdAt": "2026-08-08T18:42:36.922175+00:00"
+  },
+  {
+    "id": "8f4b115c-2100-48b1-9fea-0cc798b8cac8",
+    "timestamp": 1786214556964,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2415.880670999968,
+    "createdAt": "2026-08-08T18:42:36.964130+00:00"
+  },
+  {
+    "id": "046bbb5b-9daa-4176-85af-2c1928bad533",
+    "timestamp": 1786214557012,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2086.8245469998783,
+    "createdAt": "2026-08-08T18:42:37.012236+00:00"
+  },
+  {
+    "id": "f9d4ba0f-4f62-4eee-8ba4-032b1631981b",
+    "timestamp": 1786214558989,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 197.57706700011113,
+    "createdAt": "2026-08-08T18:42:38.989053+00:00"
+  },
+  {
+    "id": "d901a3e2-357a-4984-8a33-48430a1716ea",
+    "timestamp": 1786214559271,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 178.7928539999939,
+    "createdAt": "2026-08-08T18:42:39.271220+00:00"
+  },
+  {
+    "id": "8200bb6d-a49e-4841-9462-5cb1014cad3c",
+    "timestamp": 1786214559505,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 183.4029350000037,
+    "createdAt": "2026-08-08T18:42:39.505748+00:00"
+  },
+  {
+    "id": "e188dfc2-749d-4228-849b-9514ab05b350",
+    "timestamp": 1786214560368,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1051.3910949998717,
+    "createdAt": "2026-08-08T18:42:40.368813+00:00"
+  },
+  {
+    "id": "eb078d47-c335-4bfc-abff-58ed30646499",
+    "timestamp": 1786214560693,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1373.814836000065,
+    "createdAt": "2026-08-08T18:42:40.693495+00:00"
+  },
+  {
+    "id": "718c1185-0f31-4ca1-a6dc-da406c0437e3",
+    "timestamp": 1786214562713,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 3163.7666980000176,
+    "createdAt": "2026-08-08T18:42:42.713276+00:00"
+  },
+  {
+    "id": "051cdc65-68a2-4b13-80af-6f2f0a69edb4",
+    "timestamp": 1786214562755,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2446.4735120000114,
+    "createdAt": "2026-08-08T18:42:42.755596+00:00"
+  },
+  {
+    "id": "54975204-5962-4fa1-befb-2bc3841a2597",
+    "timestamp": 1786214562801,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2480.0913739998123,
+    "createdAt": "2026-08-08T18:42:42.801985+00:00"
+  },
+  {
+    "id": "f7da9325-0f25-4164-92bf-2e249dc7365a",
+    "timestamp": 1786214562845,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1866.1466850001034,
+    "createdAt": "2026-08-08T18:42:42.845558+00:00"
+  },
+  {
+    "id": "0ba653c2-946b-44b4-b954-0bbd5a1c0580",
+    "timestamp": 1786214585649,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 191.73735300000772,
+    "createdAt": "2026-08-08T18:43:05.649717+00:00"
+  },
+  {
+    "id": "5a1f548d-5b4b-4d8c-85e6-3f866f82e107",
+    "timestamp": 1786214585890,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 182.2222050000164,
+    "createdAt": "2026-08-08T18:43:05.890788+00:00"
+  },
+  {
+    "id": "008c119c-3c67-4783-b8b8-725aeee2a5a6",
+    "timestamp": 1786214586298,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 361.5981099999317,
+    "createdAt": "2026-08-08T18:43:06.298755+00:00"
+  },
+  {
+    "id": "a94ae375-a253-4059-8b71-cbd4c07d3199",
+    "timestamp": 1786214586342,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 403.38698799996564,
+    "createdAt": "2026-08-08T18:43:06.342931+00:00"
+  },
+  {
+    "id": "6d7f69f8-47a3-4e5e-a644-cf872f3af1bb",
+    "timestamp": 1786214587430,
+    "method": "GET",
+    "path": "/agents",
+    "status": 200,
+    "latencyMs": 179.63922900003126,
+    "createdAt": "2026-08-08T18:43:07.431037+00:00"
+  },
+  {
+    "id": "af25ef9f-3467-4dc3-bec9-060845515636",
+    "timestamp": 1786214591659,
+    "method": "GET",
+    "path": "/agents",
+    "status": 200,
+    "latencyMs": 1869.6366589999798,
+    "createdAt": "2026-08-08T18:43:11.659402+00:00"
+  },
+  {
+    "id": "c197b57f-a864-4349-b89a-005d7e505203",
+    "timestamp": 1786214592694,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 2911.2731059999533,
+    "createdAt": "2026-08-08T18:43:12.694747+00:00"
+  },
+  {
+    "id": "fba575c2-e31c-4554-88e1-ebee88050030",
+    "timestamp": 1786214592848,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 3060.751818999961,
+    "createdAt": "2026-08-08T18:43:12.848878+00:00"
+  },
+  {
+    "id": "425358bf-a0d6-4afa-8bfd-63e5293f2b35",
+    "timestamp": 1786214593687,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 847.7443230001427,
+    "createdAt": "2026-08-08T18:43:13.687959+00:00"
+  },
+  {
+    "id": "1fa83477-2142-42eb-8cea-a425a9ecfd59",
+    "timestamp": 1786214595236,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 2393.0611620000946,
+    "createdAt": "2026-08-08T18:43:15.236168+00:00"
+  },
+  {
+    "id": "42d342c4-0f20-4d14-9d4f-055ec4610280",
+    "timestamp": 1786214611281,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 188.34664800010614,
+    "createdAt": "2026-08-08T18:43:31.281435+00:00"
+  },
+  {
+    "id": "36111e5a-60f2-4281-91e1-15db28df0b49",
+    "timestamp": 1786214611513,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 185.5004960000315,
+    "createdAt": "2026-08-08T18:43:31.513858+00:00"
+  },
+  {
+    "id": "c0443f08-0e12-41ca-b6d5-28fc96a1f73c",
+    "timestamp": 1786214614967,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 306.5197140001601,
+    "createdAt": "2026-08-08T18:43:34.967734+00:00"
+  },
+  {
+    "id": "d5cb75ad-c5c1-4edd-9bba-76b39df9213f",
+    "timestamp": 1786214615001,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 350.07683100002396,
+    "createdAt": "2026-08-08T18:43:35.001993+00:00"
+  },
+  {
+    "id": "124af4cb-77fd-459f-9a9e-fe06fce92961",
+    "timestamp": 1786214615774,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 183.62984100008362,
+    "createdAt": "2026-08-08T18:43:35.774392+00:00"
+  },
+  {
+    "id": "fe0f3341-d459-4487-9e66-f393981f1f09",
+    "timestamp": 1786214616395,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 573.9401820001149,
+    "createdAt": "2026-08-08T18:43:36.395424+00:00"
+  },
+  {
+    "id": "9be63ff8-a53c-4ee7-8732-53a480e7dcac",
+    "timestamp": 1786214616440,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 615.6668749999881,
+    "createdAt": "2026-08-08T18:43:36.440323+00:00"
+  },
+  {
+    "id": "59aa17d6-2e71-496d-8e1d-c869ad17b964",
+    "timestamp": 1786214616486,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 667.0613640001193,
+    "createdAt": "2026-08-08T18:43:36.486732+00:00"
+  },
+  {
+    "id": "bbfd98d2-9bfc-4237-aa94-454c02d7dc1c",
+    "timestamp": 1786214616885,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 399.5130880000488,
+    "createdAt": "2026-08-08T18:43:36.885207+00:00"
+  },
+  {
+    "id": "840c7766-e46b-4130-b846-f594f3e9bc6a",
+    "timestamp": 1786214617103,
+    "method": "GET",
+    "path": "/ai/analyze/{symbol}",
+    "status": 200,
+    "latencyMs": 564.5253120001144,
+    "createdAt": "2026-08-08T18:43:37.103917+00:00"
+  },
+  {
+    "id": "1b426cff-e51d-471e-acfb-fec151570f50",
+    "timestamp": 1786214624416,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 958.0556920000163,
+    "createdAt": "2026-08-08T18:43:44.416319+00:00"
+  },
+  {
+    "id": "21ec637d-ee50-4d06-bf43-e32e92731ec7",
+    "timestamp": 1786214624864,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 1390.770767000049,
+    "createdAt": "2026-08-08T18:43:44.864864+00:00"
+  },
+  {
+    "id": "72cace51-3ba6-493d-9516-e96fbcae5636",
+    "timestamp": 1786214624929,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1462.717393000048,
+    "createdAt": "2026-08-08T18:43:44.929573+00:00"
+  },
+  {
+    "id": "04fb588b-23df-4730-8215-b3c11138404c",
+    "timestamp": 1786214625301,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 218.70434700008445,
+    "createdAt": "2026-08-08T18:43:45.301038+00:00"
+  },
+  {
+    "id": "fc9238d5-af37-4800-ae4a-5607cded3ba5",
+    "timestamp": 1786214626106,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 750.2246060000743,
+    "createdAt": "2026-08-08T18:43:46.106207+00:00"
+  },
+  {
+    "id": "ea024677-1b86-429d-9be4-551ea9bffe0c",
+    "timestamp": 1786214626705,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1356.493551999847,
+    "createdAt": "2026-08-08T18:43:46.705726+00:00"
+  },
+  {
+    "id": "156aa1b7-b4dc-4d21-ba1b-aaa97e877c2d",
+    "timestamp": 1786214740320,
+    "method": "GET",
+    "path": "/integrations/connections",
+    "status": 200,
+    "latencyMs": 185.69578100004946,
+    "createdAt": "2026-08-08T18:45:40.320392+00:00"
+  },
+  {
+    "id": "16b18e1c-50fa-4c71-a5d4-6eb14413d14f",
+    "timestamp": 1786214741620,
+    "method": "GET",
+    "path": "/integrations/connections",
+    "status": 200,
+    "latencyMs": 183.9053389999208,
+    "createdAt": "2026-08-08T18:45:41.620245+00:00"
+  },
+  {
+    "id": "2ccb3297-305d-4a27-907c-93c779440df3",
+    "timestamp": 1786214753763,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 797.6767840000321,
+    "createdAt": "2026-08-08T18:45:53.763986+00:00"
+  },
+  {
+    "id": "b70faa23-40a3-44ef-9af8-920c59593dc5",
+    "timestamp": 1786214753961,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 1003.3781800002544,
+    "createdAt": "2026-08-08T18:45:53.961225+00:00"
+  },
+  {
+    "id": "374521e7-bef5-49de-aaec-fa191d567a22",
+    "timestamp": 1786214754005,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 1047.9054769998584,
+    "createdAt": "2026-08-08T18:45:54.005922+00:00"
+  },
+  {
+    "id": "bb8930d5-ba71-4ef5-9570-68eb0671a7f0",
+    "timestamp": 1786214754052,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 1094.2713039999035,
+    "createdAt": "2026-08-08T18:45:54.052443+00:00"
+  },
+  {
+    "id": "0f89b0db-e641-445e-b34f-0fedc82eeb34",
+    "timestamp": 1786214754100,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 939.708630000041,
+    "createdAt": "2026-08-08T18:45:54.100296+00:00"
+  },
+  {
+    "id": "1106e7e8-d0f1-4cb9-aa1b-4339aef8179f",
+    "timestamp": 1786214754535,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 221.34869699993942,
+    "createdAt": "2026-08-08T18:45:54.535819+00:00"
+  },
+  {
+    "id": "b42744f4-9655-41e8-a02a-6d24e9bf21f7",
+    "timestamp": 1786214755146,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 617.5844939998569,
+    "createdAt": "2026-08-08T18:45:55.146932+00:00"
+  },
+  {
+    "id": "e9a3672d-5837-4ea0-8562-7d9fd5d11ee6",
+    "timestamp": 1786214755391,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 797.1950419996574,
+    "createdAt": "2026-08-08T18:45:55.391417+00:00"
+  },
+  {
+    "id": "a3090952-b788-4446-b5e8-3dd03421ada7",
+    "timestamp": 1786214755445,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 858.5788450000109,
+    "createdAt": "2026-08-08T18:45:55.445865+00:00"
+  },
+  {
+    "id": "d8e4a47d-b2f4-4e9f-856e-3d903b264cb4",
+    "timestamp": 1786214755490,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 900.3552209996997,
+    "createdAt": "2026-08-08T18:45:55.490869+00:00"
+  },
+  {
+    "id": "3dda3664-1265-4313-975e-33bbff77cb03",
+    "timestamp": 1786214931548,
+    "method": "POST",
+    "path": "/pipeline/analyze",
+    "status": 200,
+    "latencyMs": 10336.012141000083,
+    "createdAt": "2026-08-08T18:48:51.548660+00:00"
+  },
+  {
+    "id": "485ffef9-0d6c-4b2e-90e9-87031db03736",
+    "timestamp": 1786214937641,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 206.64111500036597,
+    "createdAt": "2026-08-08T18:48:57.641940+00:00"
+  },
+  {
+    "id": "a7d8ca54-8e1e-47ee-bfe6-adb348875ca4",
+    "timestamp": 1786215087336,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 583.6097219998919,
+    "createdAt": "2026-08-08T18:51:27.336087+00:00"
+  },
+  {
+    "id": "e430e82b-05a3-4b61-a739-634584de592b",
+    "timestamp": 1786215087944,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1181.9694079999863,
+    "createdAt": "2026-08-08T18:51:27.944206+00:00"
+  },
+  {
+    "id": "d7c529d6-532c-49d2-8389-28e5a77e936e",
+    "timestamp": 1786215087990,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 1224.8656469996604,
+    "createdAt": "2026-08-08T18:51:27.990844+00:00"
+  },
+  {
+    "id": "fd238c34-f14d-44d6-80ab-a3ca7d133f63",
+    "timestamp": 1786215088036,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1272.3532670001987,
+    "createdAt": "2026-08-08T18:51:28.036520+00:00"
+  },
+  {
+    "id": "0fd04915-fb85-4ced-9c2d-a3976c3f6fa4",
+    "timestamp": 1786215088469,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 211.36210700024094,
+    "createdAt": "2026-08-08T18:51:28.469148+00:00"
+  },
+  {
+    "id": "9cf614b8-d9f0-4558-98cb-98decf1e4988",
+    "timestamp": 1786215089106,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 584.1923709999719,
+    "createdAt": "2026-08-08T18:51:29.106144+00:00"
+  },
+  {
+    "id": "12383e76-22b7-48db-8832-e0ae48f70b5d",
+    "timestamp": 1786215089521,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 993.8162060002469,
+    "createdAt": "2026-08-08T18:51:29.521209+00:00"
+  },
+  {
+    "id": "6438b32d-c27c-446f-9a54-b71df3f5c723",
+    "timestamp": 1786215089567,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1043.3770559998266,
+    "createdAt": "2026-08-08T18:51:29.567371+00:00"
+  },
+  {
+    "id": "a1eb2940-3dc2-40b0-8aa4-e0f99284a507",
+    "timestamp": 1786215091982,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 231.79954900024313,
+    "createdAt": "2026-08-08T18:51:31.982416+00:00"
+  },
+  {
+    "id": "995847e9-eb4f-443a-a2ef-b69c1d9bcb03",
+    "timestamp": 1786215097386,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 190.47457800024858,
+    "createdAt": "2026-08-08T18:51:37.386395+00:00"
+  },
+  {
+    "id": "254e09f2-acd7-41d9-98b8-1486f5d6d555",
+    "timestamp": 1786215102370,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 240.51268799985337,
+    "createdAt": "2026-08-08T18:51:42.370049+00:00"
+  },
+  {
+    "id": "db7c065b-5681-4898-9d6a-8e5ca12287c7",
+    "timestamp": 1786215107487,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 362.64876199993523,
+    "createdAt": "2026-08-08T18:51:47.487063+00:00"
+  },
+  {
+    "id": "57bfa7de-4b50-42d8-967a-6b1a6639b172",
+    "timestamp": 1786215112283,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 195.4301700002361,
+    "createdAt": "2026-08-08T18:51:52.283327+00:00"
+  },
+  {
+    "id": "5dd1519c-f020-44f1-a4fe-eeaeb5358b33",
+    "timestamp": 1786215123168,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 200.54757800016887,
+    "createdAt": "2026-08-08T18:52:03.168418+00:00"
+  },
+  {
+    "id": "39424d80-2841-4468-8fed-539b917ca2d0",
+    "timestamp": 1786215124038,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 182.96161400030542,
+    "createdAt": "2026-08-08T18:52:04.038900+00:00"
+  },
+  {
+    "id": "64a3eb3e-1088-425d-9dfd-617e95414804",
+    "timestamp": 1786215128202,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 180.8447499997783,
+    "createdAt": "2026-08-08T18:52:08.202982+00:00"
+  },
+  {
+    "id": "168f4e2e-f80c-4d4c-ba1e-8bcc299573e2",
+    "timestamp": 1786215133420,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 328.0421849999584,
+    "createdAt": "2026-08-08T18:52:13.420504+00:00"
+  },
+  {
+    "id": "022ae2ce-2e9b-4b30-a66b-a8be6377a5c0",
+    "timestamp": 1786215138609,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 544.4967010002983,
+    "createdAt": "2026-08-08T18:52:18.609492+00:00"
+  },
+  {
+    "id": "f466c9f8-6489-4b3b-9d3e-31947c8ea259",
+    "timestamp": 1786215143214,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 199.447808000059,
+    "createdAt": "2026-08-08T18:52:23.214261+00:00"
+  },
+  {
+    "id": "24676c96-c7ab-4aea-91f6-839e4dabb7a2",
+    "timestamp": 1786215149068,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 189.378379000118,
+    "createdAt": "2026-08-08T18:52:29.068923+00:00"
+  },
+  {
+    "id": "6176fd43-bc99-4c3e-8912-48fd6013025a",
+    "timestamp": 1786215153237,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 197.6711269999214,
+    "createdAt": "2026-08-08T18:52:33.237619+00:00"
+  },
+  {
+    "id": "af7287ef-bb73-43b8-ad30-5c1b7d12877f",
+    "timestamp": 1786215158241,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 208.03918199999316,
+    "createdAt": "2026-08-08T18:52:38.241643+00:00"
+  },
+  {
+    "id": "f7108fad-3c36-4b7c-b0f6-15352ee0320a",
+    "timestamp": 1786215163399,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 322.3452610000095,
+    "createdAt": "2026-08-08T18:52:43.399494+00:00"
+  },
+  {
+    "id": "150fd206-1a6f-43cd-9e01-67884ef18f17",
+    "timestamp": 1786215168064,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 928.1664340001043,
+    "createdAt": "2026-08-08T18:52:48.064225+00:00"
+  },
+  {
+    "id": "81d1e5a6-8aa5-45d6-92b4-95ad693d8368",
+    "timestamp": 1786215172238,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 192.80757800015635,
+    "createdAt": "2026-08-08T18:52:52.238757+00:00"
+  },
+  {
+    "id": "80380db2-8797-4d2f-8c63-87a329fefa7b",
+    "timestamp": 1786215177281,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 194.29274699996313,
+    "createdAt": "2026-08-08T18:52:57.281901+00:00"
+  },
+  {
+    "id": "354b62f4-556a-4f84-9709-e2c3ac9c3096",
+    "timestamp": 1786215181127,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 564.0933969998514,
+    "createdAt": "2026-08-08T18:53:01.127463+00:00"
+  },
+  {
+    "id": "ce1ee86e-3630-4a06-93e9-3fe8d2912004",
+    "timestamp": 1786215181478,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 898.4494999999697,
+    "createdAt": "2026-08-08T18:53:01.478180+00:00"
+  },
+  {
+    "id": "68991635-2deb-4376-b291-f7da90350184",
+    "timestamp": 1786215181523,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 945.0843820000046,
+    "createdAt": "2026-08-08T18:53:01.523042+00:00"
+  },
+  {
+    "id": "22e5e809-f601-4e7f-aecd-daaae3020d0d",
+    "timestamp": 1786215182249,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 210.6484669998281,
+    "createdAt": "2026-08-08T18:53:02.249753+00:00"
+  },
+  {
+    "id": "7e68ba9d-5e04-4300-93a0-6317d827d637",
+    "timestamp": 1786215187254,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 184.5950570000241,
+    "createdAt": "2026-08-08T18:53:07.254651+00:00"
+  },
+  {
+    "id": "c9ff2dfe-186d-48b4-8e4d-5d60caef9793",
+    "timestamp": 1786215193218,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 195.99186200002805,
+    "createdAt": "2026-08-08T18:53:13.218198+00:00"
+  },
+  {
+    "id": "7046484a-1770-4961-ada6-effb369be11d",
+    "timestamp": 1786215198219,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 203.4519009998803,
+    "createdAt": "2026-08-08T18:53:18.219567+00:00"
+  },
+  {
+    "id": "d593275c-f293-4f22-b39a-a867ab3ee5d6",
+    "timestamp": 1786215203295,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 160.4686480000055,
+    "createdAt": "2026-08-08T18:53:23.295684+00:00"
+  },
+  {
+    "id": "8bca3993-33b6-4d2a-9ce9-c776b5e39115",
+    "timestamp": 1786215207343,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 186.9888460000766,
+    "createdAt": "2026-08-08T18:53:27.343391+00:00"
+  },
+  {
+    "id": "beea5885-8432-4f69-879a-f28c40442b8e",
+    "timestamp": 1786215213228,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 181.18651700024202,
+    "createdAt": "2026-08-08T18:53:33.228159+00:00"
+  },
+  {
+    "id": "8f1bc1e9-d5ab-49b8-b049-ba35c4bd20b5",
+    "timestamp": 1786215218198,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 185.32835199994224,
+    "createdAt": "2026-08-08T18:53:38.198255+00:00"
+  },
+  {
+    "id": "f696f52e-988b-44fa-ab28-c805847c791b",
+    "timestamp": 1786215223181,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 149.91120300010152,
+    "createdAt": "2026-08-08T18:53:43.181606+00:00"
+  },
+  {
+    "id": "7b658572-8ec5-41f0-88d1-289f1e16cfd7",
+    "timestamp": 1786215228254,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 192.7799239997512,
+    "createdAt": "2026-08-08T18:53:48.254542+00:00"
+  },
+  {
+    "id": "40ccaf84-604d-4a71-8d30-14ca2383ddc2",
+    "timestamp": 1786215233631,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 586.64270700001,
+    "createdAt": "2026-08-08T18:53:53.631237+00:00"
+  },
+  {
+    "id": "a6b04add-4596-4576-8428-703ed6b7fe7a",
+    "timestamp": 1786215239163,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 199.9186970001574,
+    "createdAt": "2026-08-08T18:53:59.163369+00:00"
+  },
+  {
+    "id": "2e01ebf8-ed51-4975-a21d-f8117f6ed776",
+    "timestamp": 1786215245784,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 244.49189599999954,
+    "createdAt": "2026-08-08T18:54:05.784221+00:00"
+  },
+  {
+    "id": "d9ac2ba6-7705-468f-9dec-6b0c9a5826d1",
+    "timestamp": 1786215248758,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 188.64363300008336,
+    "createdAt": "2026-08-08T18:54:08.758812+00:00"
+  },
+  {
+    "id": "d7a177c8-7c68-44fe-95d6-54c4afaa789c",
+    "timestamp": 1786215253280,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 246.11444600031973,
+    "createdAt": "2026-08-08T18:54:13.280682+00:00"
+  },
+  {
+    "id": "1ca1df9f-9678-4899-aca1-e0da6efe2483",
+    "timestamp": 1786215258293,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 226.64963500028534,
+    "createdAt": "2026-08-08T18:54:18.293801+00:00"
+  },
+  {
+    "id": "80348631-2c48-47d2-a2fd-4c7341674e0f",
+    "timestamp": 1786215263261,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 203.04176999979973,
+    "createdAt": "2026-08-08T18:54:23.261812+00:00"
+  },
+  {
+    "id": "c6e8f61c-5a7e-4876-98a2-42503ebb4073",
+    "timestamp": 1786215269370,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 297.2609100002046,
+    "createdAt": "2026-08-08T18:54:29.370350+00:00"
+  },
+  {
+    "id": "279eedc6-d738-4ff8-9c85-f23ee56371db",
+    "timestamp": 1786215329910,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 186.48333400005868,
+    "createdAt": "2026-08-08T18:55:29.910241+00:00"
+  },
+  {
+    "id": "4c681509-b796-4361-ab17-66119cf955e8",
+    "timestamp": 1786215388963,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 225.52857500022583,
+    "createdAt": "2026-08-08T18:56:28.963135+00:00"
+  },
+  {
+    "id": "89c22c37-7a8a-46ba-bf26-627445ce077a",
+    "timestamp": 1786215391936,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 212.90574300019216,
+    "createdAt": "2026-08-08T18:56:31.936219+00:00"
+  },
+  {
+    "id": "dfe03bbd-efaa-4bea-9689-492bf2ab75b8",
+    "timestamp": 1786215396957,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 239.30657899973085,
+    "createdAt": "2026-08-08T18:56:36.957541+00:00"
+  },
+  {
+    "id": "450eed67-ff26-40e7-acab-4f17dde72b0a",
+    "timestamp": 1786215397695,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 223.1241620002038,
+    "createdAt": "2026-08-08T18:56:37.695265+00:00"
+  },
+  {
+    "id": "38758419-8df1-4a64-bd83-18dd3686a68e",
+    "timestamp": 1786215398536,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 1064.491889999772,
+    "createdAt": "2026-08-08T18:56:38.536843+00:00"
+  },
+  {
+    "id": "ac59b603-d809-4a02-8f1b-448169fcbd5e",
+    "timestamp": 1786215398587,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1110.8957449996524,
+    "createdAt": "2026-08-08T18:56:38.587360+00:00"
+  },
+  {
+    "id": "b7a4f02c-f210-44f3-a6aa-0629dc138286",
+    "timestamp": 1786215398638,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 1166.7395179997584,
+    "createdAt": "2026-08-08T18:56:38.638731+00:00"
+  },
+  {
+    "id": "39849504-95de-44e8-a8fa-e0df117f6e06",
+    "timestamp": 1786215398918,
+    "method": "GET",
+    "path": "/ai/learning",
+    "status": 200,
+    "latencyMs": 231.52686399998856,
+    "createdAt": "2026-08-08T18:56:38.918121+00:00"
+  },
+  {
+    "id": "c4a603e5-9e07-4bfd-8c1e-25e245ff87f8",
+    "timestamp": 1786215399803,
+    "method": "GET",
+    "path": "/ai/memory",
+    "status": 200,
+    "latencyMs": 829.6409210001912,
+    "createdAt": "2026-08-08T18:56:39.803178+00:00"
+  },
+  {
+    "id": "beeaabbd-3a08-4474-b434-ed31ce2f3cc9",
+    "timestamp": 1786215399857,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 881.8743670003641,
+    "createdAt": "2026-08-08T18:56:39.857092+00:00"
+  },
+  {
+    "id": "4dc08e42-fbfc-46c5-916e-365daa4946e8",
+    "timestamp": 1786215399900,
+    "method": "GET",
+    "path": "/ai/rag",
+    "status": 200,
+    "latencyMs": 932.0921640000961,
+    "createdAt": "2026-08-08T18:56:39.900599+00:00"
+  },
+  {
+    "id": "b563b4cb-4bbe-4bc4-bbd3-ef2d10bd1145",
+    "timestamp": 1786215400960,
+    "method": "GET",
+    "path": "/agents",
+    "status": 200,
+    "latencyMs": 192.9159289998097,
+    "createdAt": "2026-08-08T18:56:40.960125+00:00"
+  },
+  {
+    "id": "7b6f62cd-59af-4e06-bb42-b35a396132bd",
+    "timestamp": 1786215401360,
+    "method": "GET",
+    "path": "/agents",
+    "status": 200,
+    "latencyMs": 213.37680700025885,
+    "createdAt": "2026-08-08T18:56:41.360552+00:00"
+  },
+  {
+    "id": "65199d31-0291-4b17-aaa4-4f9fff66f74c",
+    "timestamp": 1786215418945,
+    "method": "GET",
+    "path": "/validation/certification",
+    "status": 200,
+    "latencyMs": 232.05932300015775,
+    "createdAt": "2026-08-08T18:56:58.945466+00:00"
+  },
+  {
+    "id": "4f023f45-eb62-4529-9ea4-526a4f7e9e6b",
+    "timestamp": 1786215419433,
+    "method": "GET",
+    "path": "/validation/runs",
+    "status": 200,
+    "latencyMs": 720.0857289999476,
+    "createdAt": "2026-08-08T18:56:59.433254+00:00"
+  },
+  {
+    "id": "c6e864fa-8c49-46e9-9c1b-3ad79b4e1c24",
+    "timestamp": 1786215419484,
+    "method": "GET",
+    "path": "/validation/suites",
+    "status": 200,
+    "latencyMs": 758.9838689996213,
+    "createdAt": "2026-08-08T18:56:59.484959+00:00"
+  },
+  {
+    "id": "dd08c4df-b9c9-455a-b99b-dc99927e36cf",
+    "timestamp": 1786215419794,
+    "method": "GET",
+    "path": "/validation/certification",
+    "status": 200,
+    "latencyMs": 212.33812200034663,
+    "createdAt": "2026-08-08T18:56:59.794623+00:00"
+  },
+  {
+    "id": "64f232b3-669c-4ae6-b366-09b0a8646a4d",
+    "timestamp": 1786215420304,
+    "method": "GET",
+    "path": "/validation/suites",
+    "status": 200,
+    "latencyMs": 462.4406699999781,
+    "createdAt": "2026-08-08T18:57:00.304337+00:00"
+  },
+  {
+    "id": "b6204021-d4f1-4e2f-bed2-adaf9d74d8eb",
+    "timestamp": 1786215420356,
+    "method": "GET",
+    "path": "/validation/runs",
+    "status": 200,
+    "latencyMs": 510.03247599965107,
+    "createdAt": "2026-08-08T18:57:00.356493+00:00"
+  },
+  {
+    "id": "66626ec5-9200-4371-a1b3-c9ab3f6c9711",
+    "timestamp": 1786215430649,
+    "method": "GET",
+    "path": "/pipelines",
+    "status": 200,
+    "latencyMs": 602.4301190000187,
+    "createdAt": "2026-08-08T18:57:10.649829+00:00"
+  },
+  {
+    "id": "9e7a6495-b727-4b19-bf36-cc2c9f69904b",
+    "timestamp": 1786215430712,
+    "method": "GET",
+    "path": "/features",
+    "status": 200,
+    "latencyMs": 661.1498570000549,
+    "createdAt": "2026-08-08T18:57:10.712703+00:00"
+  },
+  {
+    "id": "653f2e4c-f29b-420d-be95-1f75116c4fb8",
+    "timestamp": 1786215431486,
+    "method": "GET",
+    "path": "/research/experiments",
+    "status": 200,
+    "latencyMs": 1427.7260049998404,
+    "createdAt": "2026-08-08T18:57:11.486564+00:00"
+  },
+  {
+    "id": "c3f41904-6585-44a4-b44a-f1d9b6d6a75d",
+    "timestamp": 1786215431544,
+    "method": "GET",
+    "path": "/features/compute/{symbol}",
+    "status": 200,
+    "latencyMs": 1480.743602000075,
+    "createdAt": "2026-08-08T18:57:11.544783+00:00"
+  },
+  {
+    "id": "1e27c1e5-4508-4996-a11c-457305d6ab63",
+    "timestamp": 1786215431597,
+    "method": "GET",
+    "path": "/pipelines/stats",
+    "status": 200,
+    "latencyMs": 1528.8108329996248,
+    "createdAt": "2026-08-08T18:57:11.597168+00:00"
+  },
+  {
+    "id": "ef656ca9-516c-4b37-a098-4640b77d12c1",
+    "timestamp": 1786215432016,
+    "method": "GET",
+    "path": "/features",
+    "status": 200,
+    "latencyMs": 361.0845150001296,
+    "createdAt": "2026-08-08T18:57:12.016216+00:00"
+  },
+  {
+    "id": "c46d43e0-bf23-4168-a98e-260b612af1ce",
+    "timestamp": 1786215433093,
+    "method": "GET",
+    "path": "/pipelines/stats",
+    "status": 200,
+    "latencyMs": 961.3083429999278,
+    "createdAt": "2026-08-08T18:57:13.093291+00:00"
+  },
+  {
+    "id": "77d6b53c-eb1f-42e0-a586-58f064149020",
+    "timestamp": 1786215433868,
+    "method": "GET",
+    "path": "/research/experiments",
+    "status": 200,
+    "latencyMs": 1697.640194000087,
+    "createdAt": "2026-08-08T18:57:13.869004+00:00"
+  },
+  {
+    "id": "a22d2d75-582b-4bbf-8936-c87576bd99c0",
+    "timestamp": 1786215433972,
+    "method": "GET",
+    "path": "/pipelines",
+    "status": 200,
+    "latencyMs": 1780.0159130001703,
+    "createdAt": "2026-08-08T18:57:13.972246+00:00"
+  },
+  {
+    "id": "7d29d68f-5803-4c75-bf99-974ba697a305",
+    "timestamp": 1786215434078,
+    "method": "GET",
+    "path": "/features/compute/{symbol}",
+    "status": 200,
+    "latencyMs": 1934.212325000317,
+    "createdAt": "2026-08-08T18:57:14.078466+00:00"
+  },
+  {
+    "id": "3bab5572-9d4c-4a45-a731-dc46c92958b9",
+    "timestamp": 1786215438453,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 219.82822800009671,
+    "createdAt": "2026-08-08T18:57:18.453639+00:00"
+  },
+  {
+    "id": "3a7fd3ea-978d-4273-b392-6533f9d8ffeb",
+    "timestamp": 1786215438928,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 697.5612870000987,
+    "createdAt": "2026-08-08T18:57:18.928599+00:00"
+  },
+  {
+    "id": "b45ddf29-9c50-410d-9ccb-087eaaaedcdc",
+    "timestamp": 1786215438984,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 756.8837979997625,
+    "createdAt": "2026-08-08T18:57:18.984457+00:00"
+  },
+  {
+    "id": "b7158117-2892-4608-a30a-bcb7936e35f8",
+    "timestamp": 1786215442457,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 275.18191599983766,
+    "createdAt": "2026-08-08T18:57:22.457363+00:00"
+  },
+  {
+    "id": "2159e8be-cfea-45c3-aad0-30bf01de942f",
+    "timestamp": 1786215442752,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 568.3873680000033,
+    "createdAt": "2026-08-08T18:57:22.752853+00:00"
+  },
+  {
+    "id": "4c411e4c-6761-44f9-9fdf-7da132842e68",
+    "timestamp": 1786215443224,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 770.4772910001338,
+    "createdAt": "2026-08-08T18:57:23.224282+00:00"
+  },
+  {
+    "id": "956b7308-f177-4df3-8a6b-c8a858b9b69f",
+    "timestamp": 1786215446785,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1485.821011999633,
+    "createdAt": "2026-08-08T18:57:26.785235+00:00"
+  },
+  {
+    "id": "5b528207-69a6-459e-87f9-efc813f51524",
+    "timestamp": 1786215447485,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 2166.3315430000694,
+    "createdAt": "2026-08-08T18:57:27.485477+00:00"
+  },
+  {
+    "id": "8e0657d6-1f3c-4785-9c1f-29eadbe764fc",
+    "timestamp": 1786215447533,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2226.337304000026,
+    "createdAt": "2026-08-08T18:57:27.533246+00:00"
+  },
+  {
+    "id": "dc25a906-b57b-4e34-918d-9399d042df3f",
+    "timestamp": 1786215448199,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 2868.557709000015,
+    "createdAt": "2026-08-08T18:57:28.199247+00:00"
+  },
+  {
+    "id": "b6c7d8c2-2788-4eef-abfd-69cc949537e9",
+    "timestamp": 1786215448249,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2935.6865289996676,
+    "createdAt": "2026-08-08T18:57:28.249581+00:00"
+  },
+  {
+    "id": "74459005-f860-437f-998a-21e91cdbe19b",
+    "timestamp": 1786215448304,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2987.2406339995905,
+    "createdAt": "2026-08-08T18:57:28.304139+00:00"
+  },
+  {
+    "id": "b40b839a-ade5-4065-8196-6106ea83cd4f",
+    "timestamp": 1786215448355,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 3028.698211000119,
+    "createdAt": "2026-08-08T18:57:28.355409+00:00"
+  },
+  {
+    "id": "f1ead01c-7662-4ac9-86d9-f1d9c6035b41",
+    "timestamp": 1786215448408,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 3080.0629610002943,
+    "createdAt": "2026-08-08T18:57:28.408809+00:00"
+  },
+  {
+    "id": "485b0458-9a81-474a-85a7-81f30e1e09c8",
+    "timestamp": 1786215448457,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2929.6023120000427,
+    "createdAt": "2026-08-08T18:57:28.457697+00:00"
+  },
+  {
+    "id": "e91f346a-2f3f-4fe0-920b-0b446150793f",
+    "timestamp": 1786215448712,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 196.87082600012218,
+    "createdAt": "2026-08-08T18:57:28.712317+00:00"
+  },
+  {
+    "id": "efca71f4-3219-4fe3-be5c-10afe925026a",
+    "timestamp": 1786215449161,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 649.5125060000646,
+    "createdAt": "2026-08-08T18:57:29.161071+00:00"
+  },
+  {
+    "id": "d48e0c1d-6667-4ea3-9fb1-d350da73dcc7",
+    "timestamp": 1786215449204,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 686.895462999928,
+    "createdAt": "2026-08-08T18:57:29.204927+00:00"
+  },
+  {
+    "id": "740b1abc-a51e-42e2-8cfa-aa7ff777534c",
+    "timestamp": 1786215449645,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 365.5768580001677,
+    "createdAt": "2026-08-08T18:57:29.645284+00:00"
+  },
+  {
+    "id": "9ded9d2b-0d01-4fcd-9bf2-153a52c81b41",
+    "timestamp": 1786215449692,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 415.89583599989055,
+    "createdAt": "2026-08-08T18:57:29.692263+00:00"
+  },
+  {
+    "id": "09eb4e46-f4ff-43be-938b-d2c0493b22ae",
+    "timestamp": 1786215450344,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 605.1368409998759,
+    "createdAt": "2026-08-08T18:57:30.344582+00:00"
+  },
+  {
+    "id": "1989e969-2d55-4e91-b897-da501b26c348",
+    "timestamp": 1786215451004,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1257.6327840001795,
+    "createdAt": "2026-08-08T18:57:31.004447+00:00"
+  },
+  {
+    "id": "aa755779-1427-4617-b6ff-c3a88055c55b",
+    "timestamp": 1786215451094,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 1348.9280710000457,
+    "createdAt": "2026-08-08T18:57:31.094392+00:00"
+  },
+  {
+    "id": "2ae1724c-9537-4cac-84dd-e2c6db32ee06",
+    "timestamp": 1786215451150,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1407.5402240000585,
+    "createdAt": "2026-08-08T18:57:31.150399+00:00"
+  },
+  {
+    "id": "d9e309b1-93a5-4169-a4a4-d83f99326d8a",
+    "timestamp": 1786215454279,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 410.2135260000068,
+    "createdAt": "2026-08-08T18:57:34.279078+00:00"
+  },
+  {
+    "id": "8786cffc-3e58-416a-899c-f876919bcd38",
+    "timestamp": 1786215454329,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 458.59320099998513,
+    "createdAt": "2026-08-08T18:57:34.330029+00:00"
+  },
+  {
+    "id": "dcf586a9-b4e3-4e40-a07b-38e68981f7c1",
+    "timestamp": 1786215454576,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 497.62706499996057,
+    "createdAt": "2026-08-08T18:57:34.576831+00:00"
+  },
+  {
+    "id": "2c6b4728-492f-48ba-99bb-69581ac74f2c",
+    "timestamp": 1786215455194,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 407.1043680000912,
+    "createdAt": "2026-08-08T18:57:35.194795+00:00"
+  },
+  {
+    "id": "75a8f90f-d58a-4b0c-9f3f-f3da848b2932",
+    "timestamp": 1786215455242,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 458.05971400022827,
+    "createdAt": "2026-08-08T18:57:35.242895+00:00"
+  },
+  {
+    "id": "6e403540-c676-482e-9726-1952c9e66933",
+    "timestamp": 1786215455487,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 200.87250599999606,
+    "createdAt": "2026-08-08T18:57:35.487346+00:00"
+  },
+  {
+    "id": "b8a95263-8d5f-48de-834d-350dd75ef16f",
+    "timestamp": 1786215476214,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 210.8888460002163,
+    "createdAt": "2026-08-08T18:57:56.214077+00:00"
+  },
+  {
+    "id": "1b78481d-688c-4135-9aef-6e8746f74bf8",
+    "timestamp": 1786215476630,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 202.47918299992307,
+    "createdAt": "2026-08-08T18:57:56.630597+00:00"
+  },
+  {
+    "id": "98069f7f-5913-4a57-950c-b9d817e4a91d",
+    "timestamp": 1786215477655,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 190.06351300004098,
+    "createdAt": "2026-08-08T18:57:57.655773+00:00"
+  },
+  {
+    "id": "42d190fb-650b-4db1-851c-8e79055ed2ea",
+    "timestamp": 1786215564354,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 368.8392839999324,
+    "createdAt": "2026-08-08T18:59:24.354241+00:00"
+  },
+  {
+    "id": "c41b832b-7e72-4ce7-8ec4-e9906eeba3cf",
+    "timestamp": 1786215584615,
+    "method": "POST",
+    "path": "/pipeline/analyze",
+    "status": 200,
+    "latencyMs": 14252.32056699997,
+    "createdAt": "2026-08-08T18:59:44.615358+00:00"
+  },
+  {
+    "id": "d93c5ecd-dcc4-475a-a1e7-df400d48f254",
+    "timestamp": 1786215584906,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 483.1280980001793,
+    "createdAt": "2026-08-08T18:59:44.906382+00:00"
+  },
+  {
+    "id": "ba18b075-2c16-483e-984d-ce65fcdcddee",
+    "timestamp": 1786215585961,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 177.59398399994097,
+    "createdAt": "2026-08-08T18:59:45.961180+00:00"
+  },
+  {
+    "id": "eedcd94e-9346-44b3-8bc6-9cf50ef476cd",
+    "timestamp": 1786215590150,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 187.06740400011768,
+    "createdAt": "2026-08-08T18:59:50.150983+00:00"
+  },
+  {
+    "id": "c5e77939-7240-4861-99bc-9a25f2565664",
+    "timestamp": 1786215594060,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 180.43829699990965,
+    "createdAt": "2026-08-08T18:59:54.060316+00:00"
+  },
+  {
+    "id": "74a3c635-f2b3-4d06-a6d8-d6bc70f8acfa",
+    "timestamp": 1786215594308,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 204.78133500000695,
+    "createdAt": "2026-08-08T18:59:54.308330+00:00"
+  },
+  {
+    "id": "102f9aa7-1232-4464-bd2b-c82612e15306",
+    "timestamp": 1786215594571,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 196.79459799999677,
+    "createdAt": "2026-08-08T18:59:54.571777+00:00"
+  },
+  {
+    "id": "8c2fc625-3673-446a-8c9f-7ebf2a5d0972",
+    "timestamp": 1786215594814,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 195.04727399998956,
+    "createdAt": "2026-08-08T18:59:54.814862+00:00"
+  },
+  {
+    "id": "5a9b6f00-3465-4936-9dd0-a2b204672971",
+    "timestamp": 1786215595054,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 191.0415140000623,
+    "createdAt": "2026-08-08T18:59:55.054034+00:00"
+  },
+  {
+    "id": "0b927147-b2d7-415c-889b-1927c8460da2",
+    "timestamp": 1786215625246,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 1079.2613159997018,
+    "createdAt": "2026-08-08T19:00:25.246389+00:00"
+  },
+  {
+    "id": "c1420a2f-2ed2-40a1-91ed-0429e84168e1",
+    "timestamp": 1786215626051,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 522.5731390000874,
+    "createdAt": "2026-08-08T19:00:26.051474+00:00"
+  },
+  {
+    "id": "4f5deb68-61c6-4c92-9827-42138c4a151e",
+    "timestamp": 1786215759871,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 1139.656156000001,
+    "createdAt": "2026-08-08T19:02:39.871855+00:00"
+  },
+  {
+    "id": "a5c0d947-9456-4ec1-9a03-f8ce94b499bf",
+    "timestamp": 1786215760546,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1824.8029709998264,
+    "createdAt": "2026-08-08T19:02:40.546445+00:00"
+  },
+  {
+    "id": "c08c93c2-3240-4888-b31c-2e18dd542e17",
+    "timestamp": 1786215760604,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 1875.931233999836,
+    "createdAt": "2026-08-08T19:02:40.604972+00:00"
+  },
+  {
+    "id": "e5f7cc10-3aae-4ef4-959d-83efb24a317e",
+    "timestamp": 1786215761080,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2339.600424999844,
+    "createdAt": "2026-08-08T19:02:41.080806+00:00"
+  },
+  {
+    "id": "be9c2320-c059-4b34-91e2-588865e5d73d",
+    "timestamp": 1786215761260,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2515.2844100002767,
+    "createdAt": "2026-08-08T19:02:41.260438+00:00"
+  },
+  {
+    "id": "f4145afc-1575-44ba-970d-8d39e167c759",
+    "timestamp": 1786215761372,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2624.9527099998886,
+    "createdAt": "2026-08-08T19:02:41.373019+00:00"
+  },
+  {
+    "id": "f0dbe5a5-bf22-47ef-ac87-11d9357ee191",
+    "timestamp": 1786215761496,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2743.7400860003436,
+    "createdAt": "2026-08-08T19:02:41.496567+00:00"
+  },
+  {
+    "id": "c51e7715-825f-4de6-9664-d103d71b7121",
+    "timestamp": 1786215761597,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2830.3396860001158,
+    "createdAt": "2026-08-08T19:02:41.597561+00:00"
+  },
+  {
+    "id": "415bb85b-299f-4804-ad7f-975826487742",
+    "timestamp": 1786215761944,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1062.9175940002824,
+    "createdAt": "2026-08-08T19:02:41.944893+00:00"
+  },
+  {
+    "id": "b360b061-2f46-48b8-9f19-a287e688d43c",
+    "timestamp": 1786215762246,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 320.6380189999436,
+    "createdAt": "2026-08-08T19:02:42.246974+00:00"
+  },
+  {
+    "id": "7e11f16b-0070-418a-a3ac-517dbf03cbbb",
+    "timestamp": 1786215763957,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 2020.7558780002728,
+    "createdAt": "2026-08-08T19:02:43.957120+00:00"
+  },
+  {
+    "id": "f7d41c6a-36e4-4320-adec-bdef33c74ec9",
+    "timestamp": 1786215764227,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2286.2643130001743,
+    "createdAt": "2026-08-08T19:02:44.227890+00:00"
+  },
+  {
+    "id": "bd220d2b-127c-42b7-80fd-7ef2c4d5691f",
+    "timestamp": 1786215764281,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2059.704109999984,
+    "createdAt": "2026-08-08T19:02:44.281909+00:00"
+  },
+  {
+    "id": "df7c1a33-1225-4467-9eb7-d96ddf75b2af",
+    "timestamp": 1786215764535,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2304.7005080002236,
+    "createdAt": "2026-08-08T19:02:44.535176+00:00"
+  },
+  {
+    "id": "280dcf44-63df-4d5d-b239-d584e957c681",
+    "timestamp": 1786215764804,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2576.449787999991,
+    "createdAt": "2026-08-08T19:02:44.804084+00:00"
+  },
+  {
+    "id": "8418ddda-4f3a-4c25-8637-96b54930f102",
+    "timestamp": 1786215765067,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2756.587667000076,
+    "createdAt": "2026-08-08T19:02:45.067394+00:00"
+  },
+  {
+    "id": "3b5d910e-a60b-41d7-8de7-3fae49ffd42a",
+    "timestamp": 1786215765116,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2576.3154370001757,
+    "createdAt": "2026-08-08T19:02:45.116978+00:00"
+  },
+  {
+    "id": "e867ca77-95da-4e5f-973a-d914d5048cd8",
+    "timestamp": 1786215765169,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 891.8151060001946,
+    "createdAt": "2026-08-08T19:02:45.169117+00:00"
+  },
+  {
+    "id": "b4466af7-c07d-4097-af55-f5a45446de8a",
+    "timestamp": 1786215780111,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 571.4981920000355,
+    "createdAt": "2026-08-08T19:03:00.111384+00:00"
+  },
+  {
+    "id": "0f904d1c-a5ff-4568-a308-333e4df165de",
+    "timestamp": 1786215780779,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1230.7150379997438,
+    "createdAt": "2026-08-08T19:03:00.779827+00:00"
+  },
+  {
+    "id": "b6bec1da-a07f-44d6-9e16-6ed3c76034ff",
+    "timestamp": 1786215780822,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 1271.9078790000822,
+    "createdAt": "2026-08-08T19:03:00.822501+00:00"
+  },
+  {
+    "id": "fad7521a-5aa4-4229-baa9-b488bc9d825f",
+    "timestamp": 1786215780871,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1325.1969709999685,
+    "createdAt": "2026-08-08T19:03:00.871926+00:00"
+  },
+  {
+    "id": "893ec3fa-794f-493d-81bc-24cbf8c699a2",
+    "timestamp": 1786215781550,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 230.5956929999411,
+    "createdAt": "2026-08-08T19:03:01.550611+00:00"
+  },
+  {
+    "id": "76970ec5-d247-4546-ab7e-1451dbf4da79",
+    "timestamp": 1786215782179,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 580.34911499999,
+    "createdAt": "2026-08-08T19:03:02.179830+00:00"
+  },
+  {
+    "id": "a6ef4aff-4318-4773-8f71-62548c49e60f",
+    "timestamp": 1786215782638,
+    "method": "GET",
+    "path": "/technical/indicators/{symbol}",
+    "status": 200,
+    "latencyMs": 1034.1497310000705,
+    "createdAt": "2026-08-08T19:03:02.638452+00:00"
+  },
+  {
+    "id": "b3b69111-bb4e-41ec-b0c7-ac81562ba79b",
+    "timestamp": 1786215782688,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1087.0667690001028,
+    "createdAt": "2026-08-08T19:03:02.688287+00:00"
+  },
+  {
+    "id": "afb71ff0-c4a6-4f2f-9eaa-d40ee77d6850",
+    "timestamp": 1786215784744,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 200.24061599997367,
+    "createdAt": "2026-08-08T19:03:04.744954+00:00"
+  },
+  {
+    "id": "00853e9d-6e16-4421-8c59-12e5713ab6dc",
+    "timestamp": 1786215789785,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 195.36022900001626,
+    "createdAt": "2026-08-08T19:03:09.785089+00:00"
+  },
+  {
+    "id": "729506e5-8c78-4697-bcf5-12607809bcc0",
+    "timestamp": 1786215794992,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 229.7797310002352,
+    "createdAt": "2026-08-08T19:03:14.992670+00:00"
+  },
+  {
+    "id": "5ba05b51-c0d1-4075-b1cd-4c5f923f24f6",
+    "timestamp": 1786215799769,
+    "method": "GET",
+    "path": "/decisions",
+    "status": 200,
+    "latencyMs": 197.78375399982906,
+    "createdAt": "2026-08-08T19:03:19.769256+00:00"
+  },
+  {
+    "id": "30214079-81da-482f-b400-910a17c11aed",
+    "timestamp": 1786215803709,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 199.2846160001136,
+    "createdAt": "2026-08-08T19:03:23.709309+00:00"
+  },
+  {
+    "id": "e96e99c0-720b-4de1-a7a5-754663a6a33d",
+    "timestamp": 1786215806388,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 2622.296989000006,
+    "createdAt": "2026-08-08T19:03:26.388444+00:00"
+  },
+  {
+    "id": "534b31dd-e833-44ec-a387-d766c7a446d7",
+    "timestamp": 1786215806441,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2671.1067119999825,
+    "createdAt": "2026-08-08T19:03:26.441165+00:00"
+  },
+  {
+    "id": "d3460a5f-9ac5-40c0-b286-c9c4b785e825",
+    "timestamp": 1786215806491,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 2696.5826270002253,
+    "createdAt": "2026-08-08T19:03:26.491327+00:00"
+  },
+  {
+    "id": "56c146e0-6522-4192-b1ea-6381c8264a89",
+    "timestamp": 1786215806535,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2761.135084000216,
+    "createdAt": "2026-08-08T19:03:26.535420+00:00"
+  },
+  {
+    "id": "5291d0b1-63dd-4c16-a204-fbb6140e9e86",
+    "timestamp": 1786215806780,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 3001.033301999996,
+    "createdAt": "2026-08-08T19:03:26.780832+00:00"
+  },
+  {
+    "id": "0b4ba87b-d7e3-4993-a2d4-73eb988065e2",
+    "timestamp": 1786215806835,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 3052.576198999759,
+    "createdAt": "2026-08-08T19:03:26.835366+00:00"
+  },
+  {
+    "id": "ade10b3a-bbd4-4c6e-9c98-633d1114df47",
+    "timestamp": 1786215806907,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 3121.766598999784,
+    "createdAt": "2026-08-08T19:03:26.907906+00:00"
+  },
+  {
+    "id": "3270d281-e7b7-471d-b7bf-8a113bf8175b",
+    "timestamp": 1786215806961,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 3140.3296950002186,
+    "createdAt": "2026-08-08T19:03:26.961180+00:00"
+  },
+  {
+    "id": "1ce44a61-ea85-4f65-b458-c8939b98f9b6",
+    "timestamp": 1786215807269,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 686.6524189999836,
+    "createdAt": "2026-08-08T19:03:27.269541+00:00"
+  },
+  {
+    "id": "649b4fc8-9a31-4419-93a1-39128b1e2fa6",
+    "timestamp": 1786215808054,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 792.9532779999136,
+    "createdAt": "2026-08-08T19:03:28.054423+00:00"
+  },
+  {
+    "id": "07ba4d8e-97bd-417b-baa8-26f509e5e824",
+    "timestamp": 1786215808164,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 898.7628449999647,
+    "createdAt": "2026-08-08T19:03:28.164154+00:00"
+  },
+  {
+    "id": "019e8738-d1a3-4ced-b20b-8921a5cea2d2",
+    "timestamp": 1786215809411,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1163.2380179999018,
+    "createdAt": "2026-08-08T19:03:29.411758+00:00"
+  },
+  {
+    "id": "e9e2c08a-e7d7-469b-b721-2e82b748c77e",
+    "timestamp": 1786215809939,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 1698.056102999999,
+    "createdAt": "2026-08-08T19:03:29.939217+00:00"
+  },
+  {
+    "id": "862c2b65-3941-4a87-a5bc-f4b57ed887db",
+    "timestamp": 1786215810493,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 2248.963867999919,
+    "createdAt": "2026-08-08T19:03:30.493105+00:00"
+  },
+  {
+    "id": "94d3b12a-0d8c-42ff-8f45-92944ee327ed",
+    "timestamp": 1786215810846,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2594.508288999805,
+    "createdAt": "2026-08-08T19:03:30.846804+00:00"
+  },
+  {
+    "id": "404e6ef4-81db-4b89-9b60-c708c7221cbe",
+    "timestamp": 1786215810898,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2643.1449720003,
+    "createdAt": "2026-08-08T19:03:30.898609+00:00"
+  },
+  {
+    "id": "fdf3dae8-4759-47cd-880f-1fab0d1920ef",
+    "timestamp": 1786215810949,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2689.976730000126,
+    "createdAt": "2026-08-08T19:03:30.949378+00:00"
+  },
+  {
+    "id": "985ee98a-70ff-4ffa-a35e-1e6040de26a8",
+    "timestamp": 1786215811051,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2789.7319869998682,
+    "createdAt": "2026-08-08T19:03:31.051240+00:00"
+  },
+  {
+    "id": "b9114010-09d5-443c-ba36-c58b898eee4f",
+    "timestamp": 1786215811102,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2839.621151999836,
+    "createdAt": "2026-08-08T19:03:31.102809+00:00"
+  },
+  {
+    "id": "79a05cc9-b070-40bf-b61e-a0db6c4d4984",
+    "timestamp": 1786215811568,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 975.3240469999582,
+    "createdAt": "2026-08-08T19:03:31.568818+00:00"
+  },
+  {
+    "id": "d61f42a2-abe0-4e3f-a1e5-c5898b4e1f95",
+    "timestamp": 1786215811619,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 776.3987530001941,
+    "createdAt": "2026-08-08T19:03:31.619351+00:00"
+  },
+  {
+    "id": "17650562-9f5e-40c0-900e-301b174f3add",
+    "timestamp": 1786215811861,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 193.82216999974844,
+    "createdAt": "2026-08-08T19:03:31.862018+00:00"
+  },
+  {
+    "id": "10e9fe1c-06d8-412a-a513-b242cc41d59e",
+    "timestamp": 1786215812748,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 181.76052299986623,
+    "createdAt": "2026-08-08T19:03:32.748626+00:00"
+  },
+  {
+    "id": "3254f6c4-84ff-487c-8f33-7915bbef02e9",
+    "timestamp": 1786215975364,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 1212.2041929997067,
+    "createdAt": "2026-08-08T19:06:15.364757+00:00"
+  },
+  {
+    "id": "bbb068cb-b3d5-430c-9bb4-464986066f9f",
+    "timestamp": 1786215975911,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1743.389823999678,
+    "createdAt": "2026-08-08T19:06:15.911688+00:00"
+  },
+  {
+    "id": "249a9af9-1c6c-4e63-9302-3b9a3a65f2f4",
+    "timestamp": 1786215975964,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1792.0548100000815,
+    "createdAt": "2026-08-08T19:06:15.964080+00:00"
+  },
+  {
+    "id": "6acc1f8d-fc01-4809-bfff-bbb2ca18ce69",
+    "timestamp": 1786215976316,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 2123.739465000199,
+    "createdAt": "2026-08-08T19:06:16.317017+00:00"
+  },
+  {
+    "id": "fe45ec16-bc4e-4754-8ece-e87a0f8b6a15",
+    "timestamp": 1786215976868,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 2460.4105739999795,
+    "createdAt": "2026-08-08T19:06:16.868700+00:00"
+  },
+  {
+    "id": "8c23c260-94a7-48e6-886c-7f005b0d5e0f",
+    "timestamp": 1786215976961,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2770.850466000411,
+    "createdAt": "2026-08-08T19:06:16.961526+00:00"
+  },
+  {
+    "id": "3378c5e0-24c9-4ba8-a041-0122d0bad9f2",
+    "timestamp": 1786215977035,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2838.711590999992,
+    "createdAt": "2026-08-08T19:06:17.035951+00:00"
+  },
+  {
+    "id": "abd11120-7ce1-4308-96c6-098fc588a273",
+    "timestamp": 1786215977097,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2692.6867779998247,
+    "createdAt": "2026-08-08T19:06:17.097079+00:00"
+  },
+  {
+    "id": "0a68d057-e7d9-441b-976c-5f4a53d1d10d",
+    "timestamp": 1786215977171,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2758.5560719999194,
+    "createdAt": "2026-08-08T19:06:17.171259+00:00"
+  },
+  {
+    "id": "631184a6-74d6-431b-8edc-0091afe29657",
+    "timestamp": 1786215977977,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 648.9032339995902,
+    "createdAt": "2026-08-08T19:06:17.977039+00:00"
+  },
+  {
+    "id": "6c27007e-97fd-4152-a70c-1d2736eeb585",
+    "timestamp": 1786215978679,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1335.537463000037,
+    "createdAt": "2026-08-08T19:06:18.679224+00:00"
+  },
+  {
+    "id": "2e31b3e7-189d-49f0-8388-8a77f4d9f18b",
+    "timestamp": 1786215978768,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1407.2713919999842,
+    "createdAt": "2026-08-08T19:06:18.768129+00:00"
+  },
+  {
+    "id": "80d67e9f-1251-4cbb-b4a6-1d4163cd3f48",
+    "timestamp": 1786215979414,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 1320.6506009996701,
+    "createdAt": "2026-08-08T19:06:19.414068+00:00"
+  },
+  {
+    "id": "d8b1be8f-c41e-4e4f-901a-f281a371eb64",
+    "timestamp": 1786215980004,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1364.7124969998004,
+    "createdAt": "2026-08-08T19:06:20.004149+00:00"
+  },
+  {
+    "id": "065a7113-013b-4cd0-95b1-75d4ec849e06",
+    "timestamp": 1786215980706,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2055.5623879999985,
+    "createdAt": "2026-08-08T19:06:20.706629+00:00"
+  },
+  {
+    "id": "4cd643c6-3774-4333-940b-472feaf5b6e4",
+    "timestamp": 1786215980774,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2120.9947999996075,
+    "createdAt": "2026-08-08T19:06:20.774181+00:00"
+  },
+  {
+    "id": "a3018d59-f994-417c-b4dd-8def4093bcfc",
+    "timestamp": 1786215981838,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2671.5040080002836,
+    "createdAt": "2026-08-08T19:06:21.840637+00:00"
+  },
+  {
+    "id": "593f6c6a-55cd-4ff6-bba7-85e3caab3c4a",
+    "timestamp": 1786215981944,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 3277.2220390002076,
+    "createdAt": "2026-08-08T19:06:21.944266+00:00"
+  },
+  {
+    "id": "51fa2ae8-46a0-47b2-9d58-8cf2b4edf807",
+    "timestamp": 1786215992152,
+    "method": "GET",
+    "path": "/ai/analyze/{symbol}",
+    "status": 200,
+    "latencyMs": 377.53334499984703,
+    "createdAt": "2026-08-08T19:06:32.152861+00:00"
+  },
+  {
+    "id": "7e7c1878-ddcb-4b1e-b86a-b5d27a0610c6",
+    "timestamp": 1786215993780,
+    "method": "GET",
+    "path": "/ai/analyze/{symbol}",
+    "status": 200,
+    "latencyMs": 660.1880500002153,
+    "createdAt": "2026-08-08T19:06:33.780292+00:00"
+  },
+  {
+    "id": "e1985ed2-ecbf-4853-acbb-5ac274946d0b",
+    "timestamp": 1786216017634,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 445.9268919999886,
+    "createdAt": "2026-08-08T19:06:57.634327+00:00"
+  },
+  {
+    "id": "873c126a-ff42-4879-bf37-fa796ef668d8",
+    "timestamp": 1786216018231,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 492.08464799994545,
+    "createdAt": "2026-08-08T19:06:58.231918+00:00"
+  },
+  {
+    "id": "eb822433-00e4-4d50-acb3-4f159858b7cd",
+    "timestamp": 1786216018281,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 539.2953620003027,
+    "createdAt": "2026-08-08T19:06:58.281578+00:00"
+  },
+  {
+    "id": "88383c08-9838-4b9d-bb4d-80fb2636e3a0",
+    "timestamp": 1786216018535,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 198.58215200019913,
+    "createdAt": "2026-08-08T19:06:58.535500+00:00"
+  },
+  {
+    "id": "5f6e3bb5-d279-4fa7-8996-91d65e4b9390",
+    "timestamp": 1786216019159,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 481.7698450001444,
+    "createdAt": "2026-08-08T19:06:59.159250+00:00"
+  },
+  {
+    "id": "62dcc6bc-b38b-40bb-819c-66c96112890b",
+    "timestamp": 1786216019484,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 232.8244190002806,
+    "createdAt": "2026-08-08T19:06:59.484620+00:00"
+  },
+  {
+    "id": "0b6e95b6-1b80-4e4f-b618-a95301f41dde",
+    "timestamp": 1786216019733,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 479.5941870002025,
+    "createdAt": "2026-08-08T19:06:59.733410+00:00"
+  },
+  {
+    "id": "47f1028b-faf1-4cea-8eae-b8178599e9a0",
+    "timestamp": 1786216021915,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 207.71299299985913,
+    "createdAt": "2026-08-08T19:07:01.915296+00:00"
+  },
+  {
+    "id": "53e9e8f9-998d-4c3b-a34f-9051a2d11cdc",
+    "timestamp": 1786216027280,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 275.1365970002553,
+    "createdAt": "2026-08-08T19:07:07.280250+00:00"
+  },
+  {
+    "id": "36cccca7-8d84-4006-965d-dbb8cee1cd15",
+    "timestamp": 1786216028163,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 224.50594099973387,
+    "createdAt": "2026-08-08T19:07:08.163581+00:00"
+  },
+  {
+    "id": "9b607474-3c76-4937-997f-902ae5721839",
+    "timestamp": 1786216028835,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 595.2577620000739,
+    "createdAt": "2026-08-08T19:07:08.835906+00:00"
+  },
+  {
+    "id": "fcb2b0ed-284a-4d3a-b45b-88c3ff0c9e83",
+    "timestamp": 1786216029912,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 269.31123500025933,
+    "createdAt": "2026-08-08T19:07:09.912405+00:00"
+  },
+  {
+    "id": "98b92f3e-ea4f-48f6-a652-c653cd0e3436",
+    "timestamp": 1786216030214,
+    "method": "POST",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 237.86824400031037,
+    "createdAt": "2026-08-08T19:07:10.214109+00:00"
+  },
+  {
+    "id": "04f61bb3-5aae-48a6-b158-f7f58d1a4017",
+    "timestamp": 1786216031218,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 279.74255200024345,
+    "createdAt": "2026-08-08T19:07:11.218250+00:00"
+  },
+  {
+    "id": "6c9a1e7a-e136-4b47-9616-0f9ab8e6443e",
+    "timestamp": 1786216104884,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 363.4070469997823,
+    "createdAt": "2026-08-08T19:08:24.884583+00:00"
+  },
+  {
+    "id": "964af19c-db02-4e77-bf07-37e95c465d1d",
+    "timestamp": 1786216105230,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 246.66379699965546,
+    "createdAt": "2026-08-08T19:08:25.230856+00:00"
+  },
+  {
+    "id": "8a274b1f-8118-41ed-9885-96d903e93a8e",
+    "timestamp": 1786216110266,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1815.4222999996819,
+    "createdAt": "2026-08-08T19:08:30.266639+00:00"
+  },
+  {
+    "id": "ae2d6087-1665-4044-96b9-1243e62dac63",
+    "timestamp": 1786216110537,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2095.111096999972,
+    "createdAt": "2026-08-08T19:08:30.537846+00:00"
+  },
+  {
+    "id": "3777a0a1-c811-4716-b416-3806d1dcfd27",
+    "timestamp": 1786216110786,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2340.8945599999242,
+    "createdAt": "2026-08-08T19:08:30.786191+00:00"
+  },
+  {
+    "id": "71a94b6b-2b1e-4a4d-88a0-8078f6210fd4",
+    "timestamp": 1786216110829,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2382.0542640000895,
+    "createdAt": "2026-08-08T19:08:30.829953+00:00"
+  },
+  {
+    "id": "6a693d27-aaf8-4a2f-9cfe-ec3d88e0a240",
+    "timestamp": 1786216111078,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 2602.077492999797,
+    "createdAt": "2026-08-08T19:08:31.078349+00:00"
+  },
+  {
+    "id": "d8ee1cc4-83d8-4f63-a1ab-09185a6baea3",
+    "timestamp": 1786216111136,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2676.4523259998896,
+    "createdAt": "2026-08-08T19:08:31.136179+00:00"
+  },
+  {
+    "id": "92d72384-1e71-4cb2-b91e-5ab331a7e84e",
+    "timestamp": 1786216111199,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 2734.292329999789,
+    "createdAt": "2026-08-08T19:08:31.199400+00:00"
+  },
+  {
+    "id": "dcdd0617-f7df-4318-898a-3c9704bf963a",
+    "timestamp": 1786216111325,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2853.8370579999537,
+    "createdAt": "2026-08-08T19:08:31.325231+00:00"
+  },
+  {
+    "id": "2f2faed3-53e2-4318-be43-ac99c07c6048",
+    "timestamp": 1786216111414,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2932.4552279999807,
+    "createdAt": "2026-08-08T19:08:31.417183+00:00"
+  },
+  {
+    "id": "24a6b93d-833b-40a5-b1dc-dc9540be507b",
+    "timestamp": 1786216111707,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 234.51904900002774,
+    "createdAt": "2026-08-08T19:08:31.707236+00:00"
+  },
+  {
+    "id": "83d1eb3e-ac10-466b-9bd0-df35c23f1359",
+    "timestamp": 1786216112169,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 689.7749210002075,
+    "createdAt": "2026-08-08T19:08:32.169819+00:00"
+  },
+  {
+    "id": "a798bd09-b1e0-40e6-a51a-69a0fde24141",
+    "timestamp": 1786216112229,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 748.6114890002682,
+    "createdAt": "2026-08-08T19:08:32.229998+00:00"
+  },
+  {
+    "id": "d621692d-4e03-48da-b20b-8103b75b8401",
+    "timestamp": 1786216112832,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 1348.573647000194,
+    "createdAt": "2026-08-08T19:08:32.832401+00:00"
+  },
+  {
+    "id": "c94f14b0-1e20-4d6a-b6b5-3b761057dfc9",
+    "timestamp": 1786216113092,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 1142.0416189998832,
+    "createdAt": "2026-08-08T19:08:33.093049+00:00"
+  },
+  {
+    "id": "cadf3c12-7534-4003-a8d3-95fd44e80b12",
+    "timestamp": 1786216114106,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1878.3931349998966,
+    "createdAt": "2026-08-08T19:08:34.106823+00:00"
+  },
+  {
+    "id": "fcb5133c-65ed-40bb-90e5-8104ed15035d",
+    "timestamp": 1786216114149,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1339.2856440000287,
+    "createdAt": "2026-08-08T19:08:34.149932+00:00"
+  },
+  {
+    "id": "73a647bd-6c38-4e6c-b9ac-5f8ec189a358",
+    "timestamp": 1786216114196,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1388.3654710002702,
+    "createdAt": "2026-08-08T19:08:34.196216+00:00"
+  },
+  {
+    "id": "be9574f0-d838-4de4-a056-4a83df3409a7",
+    "timestamp": 1786216114245,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1440.04754999969,
+    "createdAt": "2026-08-08T19:08:34.245176+00:00"
+  },
+  {
+    "id": "c51f0240-a5a4-4c6d-a169-33b1aab65ba1",
+    "timestamp": 1786216114529,
+    "method": "POST",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 380.6245279997711,
+    "createdAt": "2026-08-08T19:08:34.529594+00:00"
+  },
+  {
+    "id": "8356337e-20d7-40b3-a529-86571ee8f3e1",
+    "timestamp": 1786216116503,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 417.04898600028173,
+    "createdAt": "2026-08-08T19:08:36.503995+00:00"
+  },
+  {
+    "id": "77bd6d9b-15c3-4db4-8584-9383ec4ce9fd",
+    "timestamp": 1786216116563,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 487.53484700000627,
+    "createdAt": "2026-08-08T19:08:36.563599+00:00"
+  },
+  {
+    "id": "d547076b-c57f-40a4-a89a-5cf4e0925685",
+    "timestamp": 1786216117966,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1339.1207859999668,
+    "createdAt": "2026-08-08T19:08:37.966656+00:00"
+  },
+  {
+    "id": "20ba33cc-52fa-4303-a697-3d3dc4e3819f",
+    "timestamp": 1786216118019,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 1390.2441459999864,
+    "createdAt": "2026-08-08T19:08:38.019991+00:00"
+  },
+  {
+    "id": "5e83ddf0-d6b1-446a-adfb-f20dbe5895ca",
+    "timestamp": 1786216118075,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 1450.35826000003,
+    "createdAt": "2026-08-08T19:08:38.075232+00:00"
+  },
+  {
+    "id": "ebf37b25-cb2c-4005-af6c-b8a52c22ce16",
+    "timestamp": 1786216118556,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 482.7436239997951,
+    "createdAt": "2026-08-08T19:08:38.556778+00:00"
+  },
+  {
+    "id": "f52bcb0e-8264-4699-b475-008c6b242d67",
+    "timestamp": 1786216118641,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 514.4268779999948,
+    "createdAt": "2026-08-08T19:08:38.641562+00:00"
+  },
+  {
+    "id": "9f143d8a-b783-4904-9ed9-bb79d5327634",
+    "timestamp": 1786216119338,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 596.6539770001873,
+    "createdAt": "2026-08-08T19:08:39.338128+00:00"
+  },
+  {
+    "id": "f098c793-b352-482b-bf16-fd0d7b917761",
+    "timestamp": 1786216119389,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 644.4133990003138,
+    "createdAt": "2026-08-08T19:08:39.389405+00:00"
+  },
+  {
+    "id": "f11f6abb-d529-4ac5-81a8-085d2309d513",
+    "timestamp": 1786216119750,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 1000.1033749999806,
+    "createdAt": "2026-08-08T19:08:39.751024+00:00"
+  },
+  {
+    "id": "50dadaff-ef87-44b2-93f5-ed4b4f784a0b",
+    "timestamp": 1786216128282,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 221.96449400007623,
+    "createdAt": "2026-08-08T19:08:48.282613+00:00"
+  },
+  {
+    "id": "17cc7467-717b-4bc5-9f46-0012453eb925",
+    "timestamp": 1786216128821,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 272.52590000034616,
+    "createdAt": "2026-08-08T19:08:48.821281+00:00"
+  },
+  {
+    "id": "f7fc5a58-4a62-44c9-8642-cf70f6c80dec",
+    "timestamp": 1786216131006,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 204.73786600041421,
+    "createdAt": "2026-08-08T19:08:51.006485+00:00"
+  },
+  {
+    "id": "2e6031e8-3844-479d-abb3-c4c5318bf20b",
+    "timestamp": 1786216134097,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 963.9141920001748,
+    "createdAt": "2026-08-08T19:08:54.097740+00:00"
+  },
+  {
+    "id": "3cf7c396-68bb-4f1e-bbdc-3d484f7f509e",
+    "timestamp": 1786216134566,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 341.6553060001206,
+    "createdAt": "2026-08-08T19:08:54.566091+00:00"
+  },
+  {
+    "id": "ce3cc079-565f-416a-9c3b-cb5d06099a37",
+    "timestamp": 1786216277285,
+    "method": "POST",
+    "path": "/trading/mode",
+    "status": 200,
+    "latencyMs": 142656.12034000014,
+    "createdAt": "2026-08-08T19:11:17.285281+00:00"
+  },
+  {
+    "id": "ae9b8c33-2259-45b3-aeb1-4565024e93a8",
+    "timestamp": 1786216278438,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1080.4101809999338,
+    "createdAt": "2026-08-08T19:11:18.438129+00:00"
+  },
+  {
+    "id": "2e708b3a-ca26-4952-8913-ec230a285411",
+    "timestamp": 1786216279335,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 1984.4031180000457,
+    "createdAt": "2026-08-08T19:11:19.335439+00:00"
+  },
+  {
+    "id": "fc2d2651-6c77-40df-8bd4-34e77583014d",
+    "timestamp": 1786216279846,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2485.185738000382,
+    "createdAt": "2026-08-08T19:11:19.846712+00:00"
+  },
+  {
+    "id": "a11a4a18-9c81-4ed2-a0ed-584ce818d3ad",
+    "timestamp": 1786216280128,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2756.8864830000166,
+    "createdAt": "2026-08-08T19:11:20.128613+00:00"
+  },
+  {
+    "id": "bfe5aa41-b73b-4a85-85f9-c422565ee7fb",
+    "timestamp": 1786216280392,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 3024.77492800017,
+    "createdAt": "2026-08-08T19:11:20.392795+00:00"
+  },
+  {
+    "id": "4017da47-d983-4aad-aa70-ad7da9ec65fe",
+    "timestamp": 1786216280514,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 2631.270833999679,
+    "createdAt": "2026-08-08T19:11:20.514420+00:00"
+  },
+  {
+    "id": "e2210f4b-19e4-4c43-ad61-eed0d6b733b6",
+    "timestamp": 1786216280625,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 3249.573760000203,
+    "createdAt": "2026-08-08T19:11:20.625744+00:00"
+  },
+  {
+    "id": "6eb781e8-a7cf-466c-8409-630f9dd8e02c",
+    "timestamp": 1786216281829,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 4441.988814000069,
+    "createdAt": "2026-08-08T19:11:21.829842+00:00"
+  },
+  {
+    "id": "8b9d7daf-20b3-43a2-92a6-23a10f1fe239",
+    "timestamp": 1786216281921,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 4511.0823959998925,
+    "createdAt": "2026-08-08T19:11:21.921854+00:00"
+  },
+  {
+    "id": "032c7877-0713-414f-b6d2-436f82ab5867",
+    "timestamp": 1786216282212,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 4334.833705000165,
+    "createdAt": "2026-08-08T19:11:22.212622+00:00"
+  },
+  {
+    "id": "40eaf88f-9601-4048-bd17-24e4d58c1db9",
+    "timestamp": 1786216282939,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 4709.574311999859,
+    "createdAt": "2026-08-08T19:11:22.939894+00:00"
+  },
+  {
+    "id": "2996fe94-faa8-4fab-adf7-016c51232658",
+    "timestamp": 1786216283215,
+    "method": "GET",
+    "path": "/news/sources",
+    "status": 200,
+    "latencyMs": 4979.025980000188,
+    "createdAt": "2026-08-08T19:11:23.215473+00:00"
+  },
+  {
+    "id": "9a5af8eb-1da1-4db2-9dac-7f9260e8eb91",
+    "timestamp": 1786216283495,
+    "method": "GET",
+    "path": "/macro/correlations",
+    "status": 200,
+    "latencyMs": 5060.9472740002275,
+    "createdAt": "2026-08-08T19:11:23.495952+00:00"
+  },
+  {
+    "id": "0069b378-1b99-47f2-aa24-3ca4bcd9b0f8",
+    "timestamp": 1786216283782,
+    "method": "GET",
+    "path": "/macro/overview",
+    "status": 200,
+    "latencyMs": 5290.534536999985,
+    "createdAt": "2026-08-08T19:11:23.782206+00:00"
+  },
+  {
+    "id": "657c5e0d-ef9f-4a0d-b721-8d3e6f27efeb",
+    "timestamp": 1786216284324,
+    "method": "GET",
+    "path": "/historical/patterns",
+    "status": 200,
+    "latencyMs": 5638.358913000047,
+    "createdAt": "2026-08-08T19:11:24.324638+00:00"
+  },
+  {
+    "id": "e77acc9b-687f-4d80-bc55-0ce59d19c6cb",
+    "timestamp": 1786216284611,
+    "method": "GET",
+    "path": "/historical/overview",
+    "status": 200,
+    "latencyMs": 5282.078371999887,
+    "createdAt": "2026-08-08T19:11:24.611611+00:00"
+  },
+  {
+    "id": "0df23afe-6b77-46c8-9b17-76d98eda65d2",
+    "timestamp": 1786216285058,
+    "method": "GET",
+    "path": "/historical/replay",
+    "status": 200,
+    "latencyMs": 5663.4547260000545,
+    "createdAt": "2026-08-08T19:11:25.058427+00:00"
+  },
+  {
+    "id": "b2cd6019-13cb-4ab3-b0f5-6b695881faca",
+    "timestamp": 1786216285102,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 5273.6718060000385,
+    "createdAt": "2026-08-08T19:11:25.102323+00:00"
+  },
+  {
+    "id": "603c022b-b245-4f50-ad43-94e54f66e2ba",
+    "timestamp": 1786216285369,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 5254.609885000264,
+    "createdAt": "2026-08-08T19:11:25.369650+00:00"
+  },
+  {
+    "id": "137bcdf9-bd03-498c-9ab1-d2cb99c7c853",
+    "timestamp": 1786216285424,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 3221.563142999912,
+    "createdAt": "2026-08-08T19:11:25.424752+00:00"
+  },
+  {
+    "id": "54389cd7-9642-41ee-b093-be2d2a420c62",
+    "timestamp": 1786216285919,
+    "method": "GET",
+    "path": "/historical/replay",
+    "status": 200,
+    "latencyMs": 5798.496233000151,
+    "createdAt": "2026-08-08T19:11:25.919751+00:00"
+  },
+  {
+    "id": "b71483bb-9996-4040-b904-5b2411ca13be",
+    "timestamp": 1786216286538,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 6169.309742999758,
+    "createdAt": "2026-08-08T19:11:26.538418+00:00"
+  },
+  {
+    "id": "3dcc4a72-d443-4a2d-976b-147bb2aad052",
+    "timestamp": 1786216286672,
+    "method": "GET",
+    "path": "/macro/correlations",
+    "status": 200,
+    "latencyMs": 5313.840121000339,
+    "createdAt": "2026-08-08T19:11:26.672701+00:00"
+  },
+  {
+    "id": "bb736e9e-33e8-4112-8169-d70c038fcf1c",
+    "timestamp": 1786216287790,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 6050.082737999674,
+    "createdAt": "2026-08-08T19:11:27.790501+00:00"
+  },
+  {
+    "id": "9937f9f2-0c52-4ca6-a770-469b2c895241",
+    "timestamp": 1786216288260,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 5764.166126999953,
+    "createdAt": "2026-08-08T19:11:28.267703+00:00"
+  },
+  {
+    "id": "786dcea2-81f2-4ff4-ba4d-412ffdbf708a",
+    "timestamp": 1786216288659,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 5090.471238000191,
+    "createdAt": "2026-08-08T19:11:28.659329+00:00"
+  },
+  {
+    "id": "5045c2b4-0d99-438b-b360-0be190bec325",
+    "timestamp": 1786216288722,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 6012.047695999627,
+    "createdAt": "2026-08-08T19:11:28.722198+00:00"
+  },
+  {
+    "id": "b0f3897c-fe35-49a2-b29c-551dc8eedad5",
+    "timestamp": 1786216288795,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 5858.821022999564,
+    "createdAt": "2026-08-08T19:11:28.795189+00:00"
+  },
+  {
+    "id": "7c336720-b398-4acf-86d8-f18d9c07b4c6",
+    "timestamp": 1786216289289,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 4882.760865999899,
+    "createdAt": "2026-08-08T19:11:29.289260+00:00"
+  },
+  {
+    "id": "c6c45c5d-fb7d-4244-9c5c-f75ed0daee43",
+    "timestamp": 1786216289342,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 6340.134297999612,
+    "createdAt": "2026-08-08T19:11:29.342560+00:00"
+  },
+  {
+    "id": "76085c7c-92c6-482a-8622-b62d9c448f4f",
+    "timestamp": 1786216289881,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 6391.549866999867,
+    "createdAt": "2026-08-08T19:11:29.881801+00:00"
+  },
+  {
+    "id": "da96e1ca-33fe-4dcb-84f6-800d1fb3c772",
+    "timestamp": 1786216290244,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 6196.449771000061,
+    "createdAt": "2026-08-08T19:11:30.244091+00:00"
+  },
+  {
+    "id": "303ed5cd-6414-4826-a575-82e7f35edbf8",
+    "timestamp": 1786216290601,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 5742.026954999801,
+    "createdAt": "2026-08-08T19:11:30.601692+00:00"
+  },
+  {
+    "id": "3cb370c6-bd59-45f4-a3ff-07ba1f419823",
+    "timestamp": 1786216291125,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 4603.653848999784,
+    "createdAt": "2026-08-08T19:11:31.125727+00:00"
+  },
+  {
+    "id": "5062cc7c-6bb5-4459-9b89-e357074d8d34",
+    "timestamp": 1786216291421,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 6369.157174000065,
+    "createdAt": "2026-08-08T19:11:31.421401+00:00"
+  },
+  {
+    "id": "749b5726-1cd7-45f0-aedf-f043e93831ee",
+    "timestamp": 1786216291845,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 6480.443321000166,
+    "createdAt": "2026-08-08T19:11:31.845564+00:00"
+  },
+  {
+    "id": "cc3b520c-613d-42cd-acb1-5797ca9839d9",
+    "timestamp": 1786216292123,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 6224.948105999829,
+    "createdAt": "2026-08-08T19:11:32.123195+00:00"
+  },
+  {
+    "id": "041a6830-48e2-40f0-b173-7459564e3be6",
+    "timestamp": 1786216292431,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 4989.951098000347,
+    "createdAt": "2026-08-08T19:11:32.431629+00:00"
+  },
+  {
+    "id": "cb4fc614-1cb9-4124-994e-b48fc4065259",
+    "timestamp": 1786216292497,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 3219.919117000245,
+    "createdAt": "2026-08-08T19:11:32.497874+00:00"
+  },
+  {
+    "id": "b0d2e4fc-9749-410d-8f75-5c2b162be8e6",
+    "timestamp": 1786216292555,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 4325.503013999878,
+    "createdAt": "2026-08-08T19:11:32.555559+00:00"
+  },
+  {
+    "id": "cf47f02c-5da4-49e3-8561-e618e36cb99d",
+    "timestamp": 1786216292615,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 4369.508004000181,
+    "createdAt": "2026-08-08T19:11:32.615527+00:00"
+  },
+  {
+    "id": "aad697a6-a0bb-4838-b107-ca3c800d57dd",
+    "timestamp": 1786216292677,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 4020.9520250000423,
+    "createdAt": "2026-08-08T19:11:32.677442+00:00"
+  },
+  {
+    "id": "d981f970-585a-443c-9f13-8d600ad2530f",
+    "timestamp": 1786216292740,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 3948.5297189999073,
+    "createdAt": "2026-08-08T19:11:32.740974+00:00"
+  },
+  {
+    "id": "6896d75f-0f55-4b01-b403-27bf4992422a",
+    "timestamp": 1786216356134,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 341.39040100035345,
+    "createdAt": "2026-08-08T19:12:36.134137+00:00"
+  },
+  {
+    "id": "e17990bf-77d3-4b6b-ba19-6c4c18a8be20",
+    "timestamp": 1786216400948,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 212.5609350000559,
+    "createdAt": "2026-08-08T19:13:20.948195+00:00"
+  },
+  {
+    "id": "bbb5d92a-80b2-40e2-9cc1-a456295c1c03",
+    "timestamp": 1786216403211,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 2200.654966000002,
+    "createdAt": "2026-08-08T19:13:23.211883+00:00"
+  },
+  {
+    "id": "8803856f-76a7-4d15-97b2-3bdaee45294e",
+    "timestamp": 1786216403482,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2481.072192999818,
+    "createdAt": "2026-08-08T19:13:23.482807+00:00"
+  },
+  {
+    "id": "737e8076-556f-4ee1-a3a1-57c445fb0d0c",
+    "timestamp": 1786216403911,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 2863.298168000256,
+    "createdAt": "2026-08-08T19:13:23.912016+00:00"
+  },
+  {
+    "id": "3e5b0318-fb62-4818-ae31-b1f0733760bb",
+    "timestamp": 1786216404159,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 3154.5981630001734,
+    "createdAt": "2026-08-08T19:13:24.159749+00:00"
+  },
+  {
+    "id": "d365ae55-1c46-4789-9c87-e9c79f106571",
+    "timestamp": 1786216404224,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 3202.94407099982,
+    "createdAt": "2026-08-08T19:13:24.224237+00:00"
+  },
+  {
+    "id": "a94765eb-fa0d-4b2e-83e9-97084666ee5a",
+    "timestamp": 1786216404286,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 3246.30820099992,
+    "createdAt": "2026-08-08T19:13:24.286181+00:00"
+  },
+  {
+    "id": "c7a6261c-f7d1-43f4-b27b-4e4ee0743126",
+    "timestamp": 1786216404342,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 3314.1180509996957,
+    "createdAt": "2026-08-08T19:13:24.342765+00:00"
+  },
+  {
+    "id": "47dd5e6d-86e0-401f-9539-85e867403198",
+    "timestamp": 1786216404402,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 3334.543475999908,
+    "createdAt": "2026-08-08T19:13:24.402483+00:00"
+  },
+  {
+    "id": "7f2aca83-5676-4e27-9e10-4e5cd2563219",
+    "timestamp": 1786216404460,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 3309.6720520002236,
+    "createdAt": "2026-08-08T19:13:24.460316+00:00"
+  },
+  {
+    "id": "6c576d53-b877-4c77-9e44-b33130998455",
+    "timestamp": 1786216404728,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 211.648637000053,
+    "createdAt": "2026-08-08T19:13:24.728536+00:00"
+  },
+  {
+    "id": "7a564fe6-6849-420f-9bd0-93fa90eff621",
+    "timestamp": 1786216405229,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 510.53099299997484,
+    "createdAt": "2026-08-08T19:13:25.229819+00:00"
+  },
+  {
+    "id": "a8fd4b88-872f-48ce-8a13-e37d922a4b22",
+    "timestamp": 1786216405502,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 979.7799890002352,
+    "createdAt": "2026-08-08T19:13:25.502319+00:00"
+  },
+  {
+    "id": "b8a4a302-729b-4371-932c-22fcb34e75ad",
+    "timestamp": 1786216406465,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 1673.0748729996776,
+    "createdAt": "2026-08-08T19:13:26.465138+00:00"
+  },
+  {
+    "id": "46dd2b5a-9f4a-43ea-a9a5-93885d48092e",
+    "timestamp": 1786216406522,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1319.8326660003659,
+    "createdAt": "2026-08-08T19:13:26.522122+00:00"
+  },
+  {
+    "id": "18836c34-8318-4d93-9386-a29adb33949c",
+    "timestamp": 1786216406977,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1777.7675219999765,
+    "createdAt": "2026-08-08T19:13:26.977195+00:00"
+  },
+  {
+    "id": "89ea0608-aeef-4331-84a0-369ebf315d9a",
+    "timestamp": 1786216407043,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 1838.1374950004101,
+    "createdAt": "2026-08-08T19:13:27.043903+00:00"
+  },
+  {
+    "id": "4d0c9282-5165-4592-a81c-6cee0c587a6b",
+    "timestamp": 1786216407113,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 1902.8950120000445,
+    "createdAt": "2026-08-08T19:13:27.113424+00:00"
+  },
+  {
+    "id": "fc0c7ec8-b2bf-4d4f-8908-35fe20c8c0ec",
+    "timestamp": 1786216407176,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1620.9289250000438,
+    "createdAt": "2026-08-08T19:13:27.176057+00:00"
+  },
+  {
+    "id": "7e5d9ad9-887f-446e-af05-42b1311167b6",
+    "timestamp": 1786216408097,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 192.9098119999253,
+    "createdAt": "2026-08-08T19:13:28.097680+00:00"
+  },
+  {
+    "id": "31bb152d-8edf-4088-b4b2-44b9c1f8bccf",
+    "timestamp": 1786216408620,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 704.1391350003323,
+    "createdAt": "2026-08-08T19:13:28.620239+00:00"
+  },
+  {
+    "id": "0361a134-c7db-454b-914d-bc784658f4db",
+    "timestamp": 1786216408673,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 763.4749589997227,
+    "createdAt": "2026-08-08T19:13:28.673143+00:00"
+  },
+  {
+    "id": "7e22fa8b-091f-4f78-95be-b72914aeeb5b",
+    "timestamp": 1786216409121,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 721.4129779999894,
+    "createdAt": "2026-08-08T19:13:29.121889+00:00"
+  },
+  {
+    "id": "70039c47-e36c-433e-8895-d309c84a0c67",
+    "timestamp": 1786216409176,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 560.4165360000479,
+    "createdAt": "2026-08-08T19:13:29.176115+00:00"
+  },
+  {
+    "id": "f62def9d-c415-45e2-b3ec-6d5bc4f62fb0",
+    "timestamp": 1786216409447,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 219.18464600003063,
+    "createdAt": "2026-08-08T19:13:29.448033+00:00"
+  },
+  {
+    "id": "fc2a9a1b-92e6-4218-bd91-3b7b1ba3ed85",
+    "timestamp": 1786216410766,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1204.9548610002603,
+    "createdAt": "2026-08-08T19:13:30.766453+00:00"
+  },
+  {
+    "id": "013f76da-0c1e-4c4d-8b81-1c41728c6f15",
+    "timestamp": 1786216412783,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 3224.2480069999147,
+    "createdAt": "2026-08-08T19:13:32.786007+00:00"
+  },
+  {
+    "id": "72bc0790-bfe3-4ee8-9173-acf7bc086d0e",
+    "timestamp": 1786216413679,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 2470.857426999828,
+    "createdAt": "2026-08-08T19:13:33.686378+00:00"
+  },
+  {
+    "id": "b29535ac-c534-4cf3-bab5-387406b90979",
+    "timestamp": 1786216414749,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 2004.9259280003753,
+    "createdAt": "2026-08-08T19:13:34.749160+00:00"
+  },
+  {
+    "id": "313dc364-1c22-49d8-aac6-c6dee112b2bc",
+    "timestamp": 1786216417509,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 212.97135299982983,
+    "createdAt": "2026-08-08T19:13:37.510008+00:00"
+  },
+  {
+    "id": "aea4d868-078f-4007-8862-39236ceda280",
+    "timestamp": 1786216418004,
+    "method": "POST",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 396.0082799999327,
+    "createdAt": "2026-08-08T19:13:38.004204+00:00"
+  },
+  {
+    "id": "a5840b24-d572-4534-9b39-276b281b358c",
+    "timestamp": 1786216455325,
+    "method": "GET",
+    "path": "/health",
+    "status": 200,
+    "latencyMs": 299.1343109997615,
+    "createdAt": "2026-08-08T19:14:15.325464+00:00"
+  },
+  {
+    "id": "caa7ac06-c701-4baf-99aa-03187494c9db",
+    "timestamp": 1786216508382,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1018.4339480001654,
+    "createdAt": "2026-08-08T19:15:08.382743+00:00"
+  },
+  {
+    "id": "483112af-cb81-435c-986f-12fb1b78ca80",
+    "timestamp": 1786216508448,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 1076.1211909998565,
+    "createdAt": "2026-08-08T19:15:08.448386+00:00"
+  },
+  {
+    "id": "b2e7bd0b-537c-4af6-8d94-6f68947a2eb7",
+    "timestamp": 1786216508509,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 1151.3194559997828,
+    "createdAt": "2026-08-08T19:15:08.509086+00:00"
+  },
+  {
+    "id": "8e865c17-b252-4186-ae84-d4b89e1f44c1",
+    "timestamp": 1786216508572,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 1210.3267649999907,
+    "createdAt": "2026-08-08T19:15:08.572320+00:00"
+  },
+  {
+    "id": "0c867455-d94d-40ee-9dd6-cb6508a32aa2",
+    "timestamp": 1786216508636,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 1268.25358699989,
+    "createdAt": "2026-08-08T19:15:08.636315+00:00"
+  },
+  {
+    "id": "119df1b1-ae67-4771-b638-5381bfb1a653",
+    "timestamp": 1786216508918,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 203.15520600024684,
+    "createdAt": "2026-08-08T19:15:08.918310+00:00"
+  },
+  {
+    "id": "3ed670d0-f7c5-4c6c-bd96-ee657095bab3",
+    "timestamp": 1786216509198,
+    "method": "GET",
+    "path": "/mt5/history",
+    "status": 200,
+    "latencyMs": 224.4162229999347,
+    "createdAt": "2026-08-08T19:15:09.198627+00:00"
+  },
+  {
+    "id": "f59c7e22-2835-4f2d-a24a-077366d29152",
+    "timestamp": 1786216509819,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 847.8676940003425,
+    "createdAt": "2026-08-08T19:15:09.819653+00:00"
+  },
+  {
+    "id": "b51beede-0823-4af0-bcc3-672f1fc64ea8",
+    "timestamp": 1786216509873,
+    "method": "GET",
+    "path": "/mt5/symbols",
+    "status": 200,
+    "latencyMs": 897.5308779999978,
+    "createdAt": "2026-08-08T19:15:09.873916+00:00"
+  },
+  {
+    "id": "cf1c973b-ee3a-4b62-b683-84641d0f9608",
+    "timestamp": 1786216509927,
+    "method": "GET",
+    "path": "/trading/orders",
+    "status": 200,
+    "latencyMs": 949.0878950000479,
+    "createdAt": "2026-08-08T19:15:09.927365+00:00"
+  },
+  {
+    "id": "286c1ab1-7426-43b3-9896-04eeeef996a3",
+    "timestamp": 1786216515707,
+    "method": "POST",
+    "path": "/trading/positions/{position_id}/close",
+    "status": 200,
+    "latencyMs": 386.5579120001712,
+    "createdAt": "2026-08-08T19:15:15.707533+00:00"
+  },
+  {
+    "id": "35c4e540-e18d-433c-9c68-3e85aefe4f2e",
+    "timestamp": 1786216516105,
+    "method": "GET",
+    "path": "/trading/positions",
+    "status": 200,
+    "latencyMs": 189.68392999977368,
+    "createdAt": "2026-08-08T19:15:16.105425+00:00"
+  },
+  {
+    "id": "50a6cc19-11d2-4a81-8d3f-a105b73aea9f",
+    "timestamp": 1786216523063,
+    "method": "GET",
+    "path": "/portfolio/equity-curve",
+    "status": 200,
+    "latencyMs": 833.1882519996725,
+    "createdAt": "2026-08-08T19:15:23.063406+00:00"
+  },
+  {
+    "id": "54e64e6f-de42-4d58-a795-e89a2222b70a",
+    "timestamp": 1786216523309,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1075.0891549996595,
+    "createdAt": "2026-08-08T19:15:23.309486+00:00"
+  },
+  {
+    "id": "d62b37e0-ffdd-47d4-ae65-7e800201d9a3",
+    "timestamp": 1786216523362,
+    "method": "GET",
+    "path": "/risk/settings",
+    "status": 200,
+    "latencyMs": 1125.5488980000337,
+    "createdAt": "2026-08-08T19:15:23.362978+00:00"
+  },
+  {
+    "id": "29a09594-4ab3-4687-a0df-6e1b460448a6",
+    "timestamp": 1786216523418,
+    "method": "GET",
+    "path": "/portfolio/daily",
+    "status": 200,
+    "latencyMs": 1174.3502049998824,
+    "createdAt": "2026-08-08T19:15:23.418260+00:00"
+  },
+  {
+    "id": "a9167b72-c81a-419b-b751-6fd4e15b8269",
+    "timestamp": 1786216523820,
+    "method": "GET",
+    "path": "/portfolio/equity-curve",
+    "status": 200,
+    "latencyMs": 242.29227599971637,
+    "createdAt": "2026-08-08T19:15:23.820709+00:00"
+  },
+  {
+    "id": "49a31ba0-f67c-4f50-8fb5-d8192dd643c8",
+    "timestamp": 1786216524280,
+    "method": "GET",
+    "path": "/risk/settings",
+    "status": 200,
+    "latencyMs": 688.2248400002027,
+    "createdAt": "2026-08-08T19:15:24.280238+00:00"
+  },
+  {
+    "id": "b97fbcdb-14ea-40b0-b361-489924830fba",
+    "timestamp": 1786216524327,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 731.9506769999862,
+    "createdAt": "2026-08-08T19:15:24.327194+00:00"
+  },
+  {
+    "id": "b06e82d9-74e6-46a3-83ac-ec1dfaf713b3",
+    "timestamp": 1786216524575,
+    "method": "GET",
+    "path": "/portfolio/daily",
+    "status": 200,
+    "latencyMs": 489.6944830002212,
+    "createdAt": "2026-08-08T19:15:24.575117+00:00"
+  },
+  {
+    "id": "cad26739-bfa5-45bb-9ce0-749cc81a398f",
+    "timestamp": 1786216526541,
+    "method": "GET",
+    "path": "/backtest/compare",
+    "status": 200,
+    "latencyMs": 260.9529060000568,
+    "createdAt": "2026-08-08T19:15:26.542038+00:00"
+  },
+  {
+    "id": "05d7e3b8-47c7-4ef0-9e47-eef418ac880a",
+    "timestamp": 1786216527045,
+    "method": "GET",
+    "path": "/backtest/compare",
+    "status": 200,
+    "latencyMs": 280.057105999731,
+    "createdAt": "2026-08-08T19:15:27.045119+00:00"
+  },
+  {
+    "id": "0b841644-cc79-43ad-ab60-ba7d5a0d12fb",
+    "timestamp": 1786216530155,
+    "method": "GET",
+    "path": "/alerts/rules",
+    "status": 200,
+    "latencyMs": 427.3812890000954,
+    "createdAt": "2026-08-08T19:15:30.155943+00:00"
+  },
+  {
+    "id": "c5d8a42f-ec83-4042-86c9-5e1ff54e4478",
+    "timestamp": 1786216530216,
+    "method": "GET",
+    "path": "/alerts",
+    "status": 200,
+    "latencyMs": 483.58282200024405,
+    "createdAt": "2026-08-08T19:15:30.216668+00:00"
+  },
+  {
+    "id": "d822c278-4a2a-440a-953a-d1036af6ea02",
+    "timestamp": 1786216530678,
+    "method": "GET",
+    "path": "/alerts",
+    "status": 200,
+    "latencyMs": 938.8518780001505,
+    "createdAt": "2026-08-08T19:15:30.678698+00:00"
+  },
+  {
+    "id": "c3e972b9-fc2b-4487-b9f3-40fe8a7c77d8",
+    "timestamp": 1786216530734,
+    "method": "GET",
+    "path": "/alerts/stats",
+    "status": 200,
+    "latencyMs": 800.1128330001848,
+    "createdAt": "2026-08-08T19:15:30.734260+00:00"
+  },
+  {
+    "id": "55b18b70-2463-43d4-baa9-e5d63728db47",
+    "timestamp": 1786216531201,
+    "method": "GET",
+    "path": "/alerts",
+    "status": 200,
+    "latencyMs": 411.1790120000478,
+    "createdAt": "2026-08-08T19:15:31.201877+00:00"
+  },
+  {
+    "id": "473d2f18-0a84-4d2b-8a29-1902faf1622b",
+    "timestamp": 1786216531261,
+    "method": "GET",
+    "path": "/alerts/rules",
+    "status": 200,
+    "latencyMs": 528.5988939999697,
+    "createdAt": "2026-08-08T19:15:31.261808+00:00"
+  },
+  {
+    "id": "2b89d148-f749-43ae-9beb-e471e0660907",
+    "timestamp": 1786216531714,
+    "method": "GET",
+    "path": "/alerts/stats",
+    "status": 200,
+    "latencyMs": 398.0532799996581,
+    "createdAt": "2026-08-08T19:15:31.714232+00:00"
+  },
+  {
+    "id": "1ba3ad4e-8f4e-4e2f-b464-114e4f36a0a5",
+    "timestamp": 1786216531770,
+    "method": "GET",
+    "path": "/alerts",
+    "status": 200,
+    "latencyMs": 509.4326059997911,
+    "createdAt": "2026-08-08T19:15:31.770288+00:00"
+  },
+  {
+    "id": "b69f91f4-2f0d-42c2-856d-7b87355bc5b4",
+    "timestamp": 1786216541475,
+    "method": "GET",
+    "path": "/integrations/connections",
+    "status": 200,
+    "latencyMs": 944.0702910001164,
+    "createdAt": "2026-08-08T19:15:41.475991+00:00"
+  },
+  {
+    "id": "07e4beb8-e4f6-4e8f-8ea8-369af2e8d18b",
+    "timestamp": 1786216542736,
+    "method": "GET",
+    "path": "/integrations/connections",
+    "status": 200,
+    "latencyMs": 823.547050000343,
+    "createdAt": "2026-08-08T19:15:42.736134+00:00"
+  },
+  {
+    "id": "d7c7f621-a9ff-47be-abbf-41eefae2a6ab",
+    "timestamp": 1786216552119,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 271.70059999980367,
+    "createdAt": "2026-08-08T19:15:52.119536+00:00"
+  },
+  {
+    "id": "8a803e2f-76a8-477e-aca6-d97fd9cb957b",
+    "timestamp": 1786216552651,
+    "method": "GET",
+    "path": "/news/sources",
+    "status": 200,
+    "latencyMs": 800.0987750001514,
+    "createdAt": "2026-08-08T19:15:52.651626+00:00"
+  },
+  {
+    "id": "f70d67ff-7d1d-4c5d-88e9-850d8cf15825",
+    "timestamp": 1786216553139,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 316.939917000127,
+    "createdAt": "2026-08-08T19:15:53.139428+00:00"
+  },
+  {
+    "id": "97272dfe-96c0-46ca-8037-91acaec32dd2",
+    "timestamp": 1786216553715,
+    "method": "GET",
+    "path": "/news/sources",
+    "status": 200,
+    "latencyMs": 417.5964529999874,
+    "createdAt": "2026-08-08T19:15:53.715829+00:00"
+  },
+  {
+    "id": "3d22cc3e-b331-40f0-b0a4-6f53ada8c3d9",
+    "timestamp": 1786216576545,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 392.8027780002594,
+    "createdAt": "2026-08-08T19:16:16.545105+00:00"
+  },
+  {
+    "id": "b938d03a-e379-459f-980c-7e2d90e5ce89",
+    "timestamp": 1786216577009,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 230.2562160002708,
+    "createdAt": "2026-08-08T19:16:17.009881+00:00"
+  },
+  {
+    "id": "fd6fadac-9cad-40a5-a7f1-2a610e5bd19c",
+    "timestamp": 1786216580514,
+    "method": "GET",
+    "path": "/macro/overview",
+    "status": 200,
+    "latencyMs": 213.94031999989238,
+    "createdAt": "2026-08-08T19:16:20.514192+00:00"
+  },
+  {
+    "id": "950b6f25-595e-46fb-b4ab-07c9fb11cd12",
+    "timestamp": 1786216580800,
+    "method": "GET",
+    "path": "/macro/correlations",
+    "status": 200,
+    "latencyMs": 497.4630100000468,
+    "createdAt": "2026-08-08T19:16:20.800912+00:00"
+  },
+  {
+    "id": "df4d2be7-73e9-4742-b375-40e42fb4c85b",
+    "timestamp": 1786216581167,
+    "method": "GET",
+    "path": "/macro/overview",
+    "status": 200,
+    "latencyMs": 216.07865800024229,
+    "createdAt": "2026-08-08T19:16:21.167217+00:00"
+  },
+  {
+    "id": "ea71fd3a-1a48-4e42-bf76-ba3ed83f480d",
+    "timestamp": 1786216581412,
+    "method": "GET",
+    "path": "/macro/correlations",
+    "status": 200,
+    "latencyMs": 196.67788800006747,
+    "createdAt": "2026-08-08T19:16:21.412488+00:00"
+  },
+  {
+    "id": "fc102264-db74-4245-8bf5-2791f99a88bd",
+    "timestamp": 1786216584392,
+    "method": "GET",
+    "path": "/historical/overview",
+    "status": 200,
+    "latencyMs": 675.0996900000246,
+    "createdAt": "2026-08-08T19:16:24.392600+00:00"
+  },
+  {
+    "id": "583dbd4e-39d0-4efb-a4a4-b039d489f84b",
+    "timestamp": 1786216584495,
+    "method": "GET",
+    "path": "/historical/replay",
+    "status": 200,
+    "latencyMs": 813.0361399998947,
+    "createdAt": "2026-08-08T19:16:24.495789+00:00"
+  },
+  {
+    "id": "9b7dfe4a-24fb-4e8a-8e51-d1eacaae7eb0",
+    "timestamp": 1786216585063,
+    "method": "GET",
+    "path": "/historical/patterns",
+    "status": 200,
+    "latencyMs": 1334.712379999928,
+    "createdAt": "2026-08-08T19:16:25.063871+00:00"
+  },
+  {
+    "id": "565bbfb0-8b43-4d70-9bd2-10f7f0dde4dc",
+    "timestamp": 1786216585434,
+    "method": "GET",
+    "path": "/historical/overview",
+    "status": 200,
+    "latencyMs": 212.01361499970517,
+    "createdAt": "2026-08-08T19:16:25.434529+00:00"
+  },
+  {
+    "id": "dece80ba-e626-4f05-8974-7f7bdf4978a0",
+    "timestamp": 1786216585749,
+    "method": "GET",
+    "path": "/historical/patterns",
+    "status": 200,
+    "latencyMs": 256.3431919998038,
+    "createdAt": "2026-08-08T19:16:25.749147+00:00"
+  },
+  {
+    "id": "f84abfc2-d6a8-4beb-87c0-b2868cbb4e2a",
+    "timestamp": 1786216586029,
+    "method": "GET",
+    "path": "/historical/replay",
+    "status": 200,
+    "latencyMs": 538.5834049998266,
+    "createdAt": "2026-08-08T19:16:26.029692+00:00"
+  },
+  {
+    "id": "f03110eb-391c-4553-ad80-1e8477fcb3dc",
+    "timestamp": 1786216592677,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 870.2932429996508,
+    "createdAt": "2026-08-08T19:16:32.677737+00:00"
+  },
+  {
+    "id": "24a0f079-8431-4576-9b73-aa8dc673ba80",
+    "timestamp": 1786216592940,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 1118.71353000015,
+    "createdAt": "2026-08-08T19:16:32.940120+00:00"
+  },
+  {
+    "id": "4cd1eca1-85ef-4371-8a3a-010caa6155b5",
+    "timestamp": 1786216593455,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 1638.1517979998534,
+    "createdAt": "2026-08-08T19:16:33.455606+00:00"
+  },
+  {
+    "id": "6c6c1162-4964-49b7-a3d8-01a347f2bde5",
+    "timestamp": 1786216593518,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 1703.3553289998054,
+    "createdAt": "2026-08-08T19:16:33.518967+00:00"
+  },
+  {
+    "id": "e04c5856-28f3-4829-b6ae-0d28e9ee61ed",
+    "timestamp": 1786216593872,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2052.4392150000494,
+    "createdAt": "2026-08-08T19:16:33.872314+00:00"
+  },
+  {
+    "id": "3839fb81-a6c4-42a0-bfbe-5c3e8cb4d011",
+    "timestamp": 1786216593929,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 1888.3893910001461,
+    "createdAt": "2026-08-08T19:16:33.929654+00:00"
+  },
+  {
+    "id": "89f96da8-c77d-4683-8820-74043677f3e7",
+    "timestamp": 1786216594178,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 1914.4393060000766,
+    "createdAt": "2026-08-08T19:16:34.178275+00:00"
+  },
+  {
+    "id": "8d8946eb-7c0a-4456-8926-53114c1e026f",
+    "timestamp": 1786216594636,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 1902.5933320003787,
+    "createdAt": "2026-08-08T19:16:34.636647+00:00"
+  },
+  {
+    "id": "be6c2cb5-cb72-40df-9989-afdece37e42f",
+    "timestamp": 1786216594754,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2013.9877030001117,
+    "createdAt": "2026-08-08T19:16:34.754062+00:00"
+  },
+  {
+    "id": "ce0487cf-20ed-4079-9d27-1b28534f3490",
+    "timestamp": 1786216595390,
+    "method": "GET",
+    "path": "/portfolio/overview",
+    "status": 200,
+    "latencyMs": 1156.995735000237,
+    "createdAt": "2026-08-08T19:16:35.390333+00:00"
+  },
+  {
+    "id": "2496f2a1-c202-43bd-b4e8-ef42769f480e",
+    "timestamp": 1786216595449,
+    "method": "GET",
+    "path": "/system/overview",
+    "status": 200,
+    "latencyMs": 699.4267479999507,
+    "createdAt": "2026-08-08T19:16:35.449071+00:00"
+  },
+  {
+    "id": "a6d951e7-5b42-4040-b707-efb93b9e27c0",
+    "timestamp": 1786216596898,
+    "method": "GET",
+    "path": "/economic/calendar",
+    "status": 200,
+    "latencyMs": 2049.2372519997843,
+    "createdAt": "2026-08-08T19:16:36.898170+00:00"
+  },
+  {
+    "id": "f7e350b0-50e1-4dee-bb08-dd7e0dbcad0f",
+    "timestamp": 1786216597117,
+    "method": "GET",
+    "path": "/news",
+    "status": 200,
+    "latencyMs": 2265.940428000249,
+    "createdAt": "2026-08-08T19:16:37.117661+00:00"
+  },
+  {
+    "id": "faf35767-f730-4a18-82f2-d8100de65279",
+    "timestamp": 1786216597219,
+    "method": "GET",
+    "path": "/market/quotes",
+    "status": 200,
+    "latencyMs": 2361.511726000117,
+    "createdAt": "2026-08-08T19:16:37.219677+00:00"
+  },
+  {
+    "id": "6dcf7cfe-9d07-4ec3-a072-defc62dfe849",
+    "timestamp": 1786216597562,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 2179.946749999999,
+    "createdAt": "2026-08-08T19:16:37.563007+00:00"
+  },
+  {
+    "id": "f2b81b78-eb24-4d10-822b-8d3dd0fa3125",
+    "timestamp": 1786216597777,
+    "method": "GET",
+    "path": "/market/candles/{symbol}",
+    "status": 200,
+    "latencyMs": 2390.071161999913,
+    "createdAt": "2026-08-08T19:16:37.777554+00:00"
+  },
+  {
+    "id": "57b20115-78f3-4cfb-9e22-838969f98871",
+    "timestamp": 1786216598048,
+    "method": "GET",
+    "path": "/ai/decisions",
+    "status": 200,
+    "latencyMs": 2600.154474000192,
+    "createdAt": "2026-08-08T19:16:38.048274+00:00"
+  },
+  {
+    "id": "1f9b56ff-2e1f-4466-aa8c-518c7a9a0b24",
+    "timestamp": 1786216598109,
+    "method": "GET",
+    "path": "/technical/multitimeframe/{symbol}",
+    "status": 200,
+    "latencyMs": 2170.0693990001128,
+    "createdAt": "2026-08-08T19:16:38.109937+00:00"
+  },
+  {
+    "id": "9d9e4ad2-43a1-4901-9c96-b6d330ae50ec",
+    "timestamp": 1786217166059,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 208.3991049994438,
+    "createdAt": "2026-08-08T19:26:06.059635+00:00"
+  },
+  {
+    "id": "ff545154-2230-4495-a70f-0852b2a85620",
+    "timestamp": 1786217166582,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 727.3319880005147,
+    "createdAt": "2026-08-08T19:26:06.582978+00:00"
+  },
+  {
+    "id": "a0952945-fb75-425f-9c8a-44ddc63ffc41",
+    "timestamp": 1786217166644,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 786.8334979993961,
+    "createdAt": "2026-08-08T19:26:06.644688+00:00"
+  },
+  {
+    "id": "92603f05-1fe3-4e9a-90f3-a785f2ec27bb",
+    "timestamp": 1786217166944,
+    "method": "GET",
+    "path": "/mt5/status",
+    "status": 200,
+    "latencyMs": 215.08734300005017,
+    "createdAt": "2026-08-08T19:26:06.944040+00:00"
+  },
+  {
+    "id": "dfc9aa2f-5124-49e6-bcd4-f8a27e6d94f3",
+    "timestamp": 1786217167225,
+    "method": "GET",
+    "path": "/capital/status",
+    "status": 200,
+    "latencyMs": 218.57884400014882,
+    "createdAt": "2026-08-08T19:26:07.225895+00:00"
+  },
+  {
+    "id": "b3f4a1e1-5d6d-40bf-9a10-75e6299dd127",
+    "timestamp": 1786217167520,
+    "method": "GET",
+    "path": "/execution/modes",
+    "status": 200,
+    "latencyMs": 521.4221909991466,
+    "createdAt": "2026-08-08T19:26:07.520706+00:00"
   }
 ]

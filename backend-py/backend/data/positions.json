@@ -18,5 +18,25 @@
     "exitPrice": 1.09,
     "closedAt": 1786204629901,
     "closeReason": "take-profit"
+  },
+  {
+    "id": "86e8d59f-f982-4d55-9c6d-24457114bdd0",
+    "symbol": "XAUUSD",
+    "side": "buy",
+    "volume": 0.1,
+    "entryPrice": 4399.8,
+    "stopLoss": 4399.55,
+    "takeProfit": 4399.9,
+    "profit": -0.02,
+    "status": "closed",
+    "openedAt": 1786216417628,
+    "orderId": "5800662f-d3f9-47fb-9c1d-7712b63bdfc2",
+    "confidence": null,
+    "source": "test",
+    "createdAt": "2026-08-08T19:13:37.628147+00:00",
+    "updatedAt": "2026-08-08T19:15:15.332314+00:00",
+    "exitPrice": 4399.6,
+    "closedAt": 1786216515332,
+    "closeReason": "manual"
   }
 ]

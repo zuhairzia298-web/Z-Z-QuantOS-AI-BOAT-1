@@ -181,12 +181,22 @@ class StrictRiskPolicyEngine:
         return all(not p.get("enabled", True) for p in ai_models)
 
     def sync_fail_closed(self):
-        """Raise capital-protection fail-closed triggers from live conditions."""
+        """Raise fail-closed triggers that are failing and clear ones that recovered.
+
+        Keeps the persisted capital-protection fail-closed flags in sync with
+        live conditions so a transient outage (e.g. a brief stale market-data
+        window) auto-recovers instead of blocking every order until a manual
+        API clear.
+        """
+        current = set(self.fail_closed_triggers())
+        active = set(capital_protection.get_status().get("fail_closed") or [])
         raised = []
-        for trigger in self.fail_closed_triggers():
-            if trigger not in (capital_protection.get_status().get("fail_closed") or []):
-                capital_protection.raise_fail_closed(trigger, f"strict-risk:{trigger}")
-                raised.append(trigger)
+        for trigger in current - active:
+            capital_protection.raise_fail_closed(trigger, f"strict-risk:{trigger}")
+            raised.append(trigger)
+        for trigger in active - current:
+            capital_protection.clear_fail_closed(trigger)
+            logger.info(f"STRICT RISK: cleared fail-closed trigger: {trigger}")
         return raised
 
     # ------------------------------------------------------------------ #

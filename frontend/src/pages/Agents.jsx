@@ -10,7 +10,7 @@ const CORE_AGENTS = [
   { name: 'Risk Manager Agent', weight: 0.0, desc: 'Veto power · no directional weight' }
 ];
 
-const PROVIDERS = ['free_local', 'paid_openai', 'paid_anthropic'];
+const PROVIDERS = ['free_local', 'paid_openai', 'paid_anthropic', 'paid_gemini', 'paid_deepseek', 'custom_http'];
 const EMPTY_FORM = { name: '', provider_type: 'free_local', model_name: '', system_prompt: '', voting_weight: 10, api_key: '' };
 
 export default function Agents() {

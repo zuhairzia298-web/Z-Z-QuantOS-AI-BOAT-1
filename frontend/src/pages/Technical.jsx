@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { useFetch } from '../api.js';
 import { Panel, Badge, Loading, Meter, StatCard } from '../components/ui.jsx';
 import CandleChart from '../components/CandleChart.jsx';
+import ProposedExecutionZone from '../components/ProposedExecutionZone.jsx';
 
 const TIMEFRAMES = ['M1', 'M5', 'M15', 'M30', 'H1', 'H4', 'D1', 'W1'];
 
@@ -116,6 +117,10 @@ export default function Technical() {
           <span className="muted">Alignment: {mtf?.summary?.alignmentRatio ? Math.round(mtf.summary.alignmentRatio * 100) + '%' : '—'}</span>
         </div>
       </Panel>
+
+      <div style={{ height: 16 }} />
+
+      <ProposedExecutionZone />
     </div>
   );
 }

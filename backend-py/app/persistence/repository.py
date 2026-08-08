@@ -308,8 +308,8 @@ class CustomAgentRepository:
         if not (0 <= weight <= 0.20):
             return {"status": "weight-must-be-0-to-20pct"}
         provider_type = data.get("provider_type") or data.get("providerType") or "free_local"
-        if provider_type not in ("free_local", "paid_openai", "paid_anthropic"):
-            return {"status": "provider-must-be-free_local-or-paid_openai-or-paid_anthropic"}
+        if provider_type not in ("free_local", "paid_openai", "paid_anthropic", "paid_gemini", "paid_deepseek", "custom_http"):
+            return {"status": "provider-must-be-free_local-or-paid_openai-or-paid_anthropic-or-paid_gemini-or-paid_deepseek-or-custom_http"}
         doc = {
             "id": data.get("id") or _new_id(),
             "name": data.get("name") or "Unnamed Agent",
