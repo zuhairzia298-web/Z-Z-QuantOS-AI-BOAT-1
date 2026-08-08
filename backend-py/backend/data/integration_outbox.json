@@ -1,0 +1,44 @@
+[
+  {
+    "id": "523d4c6a-dd4f-4c72-9d82-38b9b8c58be6",
+    "integrationId": "telegram",
+    "kind": "message",
+    "status": "pending",
+    "direction": "outbound",
+    "chatId": "",
+    "detail": "no TELEGRAM_BOT_TOKEN configured",
+    "createdAt": 1786197188393
+  },
+  {
+    "id": "2cfc4c2f-e104-431c-82d2-d9ab962e6e1d",
+    "integrationId": "discord",
+    "kind": "webhook",
+    "status": "failed",
+    "direction": "outbound",
+    "url": "https://discord.com/api/webhooks/1/x",
+    "content": "hello",
+    "detail": "http-404",
+    "createdAt": 1786197188917
+  },
+  {
+    "id": "ac3fd677-42b5-4a32-be1f-ba333518c263",
+    "integrationId": "telegram",
+    "kind": "message",
+    "status": "pending",
+    "direction": "outbound",
+    "chatId": "",
+    "detail": "no chat_id configured",
+    "createdAt": 1786197588206
+  },
+  {
+    "id": "6bb19014-0485-4f23-93d7-7d26236afe12",
+    "integrationId": "discord",
+    "kind": "webhook",
+    "status": "pending",
+    "direction": "outbound",
+    "url": "",
+    "content": "test",
+    "detail": "empty-url",
+    "createdAt": 1786197588322
+  }
+]

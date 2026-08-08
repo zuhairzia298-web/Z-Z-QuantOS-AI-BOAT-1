@@ -1,0 +1,210 @@
+[
+  {
+    "id": "reuters",
+    "name": "Reuters",
+    "type": "website",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.98,
+    "createdAt": "2026-08-07T14:48:35.411368+00:00"
+  },
+  {
+    "id": "bloomberg",
+    "name": "Bloomberg",
+    "type": "website",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.97,
+    "createdAt": "2026-08-07T14:48:35.411384+00:00"
+  },
+  {
+    "id": "cnbc",
+    "name": "CNBC",
+    "type": "website",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.9,
+    "createdAt": "2026-08-07T14:48:35.411389+00:00"
+  },
+  {
+    "id": "marketwatch",
+    "name": "MarketWatch",
+    "type": "website",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.88,
+    "createdAt": "2026-08-07T14:48:35.411395+00:00"
+  },
+  {
+    "id": "investing",
+    "name": "Investing.com",
+    "type": "website",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.85,
+    "createdAt": "2026-08-07T14:48:35.411400+00:00"
+  },
+  {
+    "id": "fed",
+    "name": "Federal Reserve",
+    "type": "official",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.99,
+    "createdAt": "2026-08-07T14:48:35.411405+00:00"
+  },
+  {
+    "id": "ecb",
+    "name": "European Central Bank",
+    "type": "official",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.99,
+    "createdAt": "2026-08-07T14:48:35.411410+00:00"
+  },
+  {
+    "id": "boj",
+    "name": "Bank of Japan",
+    "type": "official",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.99,
+    "createdAt": "2026-08-07T14:48:35.411414+00:00"
+  },
+  {
+    "id": "imf",
+    "name": "IMF",
+    "type": "official",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.98,
+    "createdAt": "2026-08-07T14:48:35.411419+00:00"
+  },
+  {
+    "id": "bis",
+    "name": "Bank for International Settlements",
+    "type": "official",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.98,
+    "createdAt": "2026-08-07T14:48:35.411423+00:00"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "type": "social",
+    "enabled": true,
+    "priority": 3,
+    "reliability": 0.65,
+    "createdAt": "2026-08-07T14:48:35.411432+00:00"
+  },
+  {
+    "id": "whatsapp",
+    "name": "WhatsApp Channels",
+    "type": "social",
+    "enabled": false,
+    "priority": 3,
+    "reliability": 0.6,
+    "createdAt": "2026-08-07T14:48:35.411436+00:00"
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "type": "social",
+    "enabled": true,
+    "priority": 3,
+    "reliability": 0.6,
+    "createdAt": "2026-08-07T14:48:35.411441+00:00"
+  },
+  {
+    "id": "reddit",
+    "name": "Reddit",
+    "type": "social",
+    "enabled": true,
+    "priority": 4,
+    "reliability": 0.5,
+    "createdAt": "2026-08-07T14:48:35.411445+00:00"
+  },
+  {
+    "id": "youtube",
+    "name": "YouTube",
+    "type": "social",
+    "enabled": true,
+    "priority": 4,
+    "reliability": 0.5,
+    "createdAt": "2026-08-07T14:48:35.411449+00:00"
+  },
+  {
+    "id": "rss",
+    "name": "RSS Feeds",
+    "type": "rss",
+    "enabled": true,
+    "priority": 2,
+    "reliability": 0.8,
+    "createdAt": "2026-08-07T14:48:35.411464+00:00"
+  },
+  {
+    "id": "premium_api",
+    "name": "Premium News APIs",
+    "type": "api",
+    "enabled": true,
+    "priority": 1,
+    "reliability": 0.95,
+    "createdAt": "2026-08-07T14:48:35.411469+00:00"
+  },
+  {
+    "id": "custom_api",
+    "name": "Custom APIs",
+    "type": "api",
+    "enabled": false,
+    "priority": 2,
+    "reliability": 0.8,
+    "createdAt": "2026-08-07T14:48:35.411474+00:00"
+  },
+  {
+    "id": "x",
+    "name": "X (Twitter)",
+    "type": "social",
+    "enabled": true,
+    "priority": 3,
+    "reliability": 0.6,
+    "createdAt": "2026-08-08T11:33:13.341908+00:00"
+  },
+  {
+    "id": "77bb6236-45ee-4507-8cbd-4f84709e38e3",
+    "name": "GoldRush RSS",
+    "type": "rss",
+    "url": "https://example.com/feed.xml",
+    "priority": 10,
+    "reliability": 0.7,
+    "enabled": true,
+    "createdAt": "2026-08-08T11:33:14.455340+00:00"
+  },
+  {
+    "id": "7ca4fdc6-307d-431b-877c-336dbc1e6200",
+    "name": "Smoke Test Source",
+    "type": "rss",
+    "priority": 10,
+    "reliability": 0.7,
+    "enabled": true,
+    "createdAt": "2026-08-08T17:14:50.746046+00:00"
+  },
+  {
+    "id": "d5039f65-b1f8-4f66-91a3-612252a33989",
+    "name": "Smoke Test Source",
+    "type": "rss",
+    "priority": 10,
+    "reliability": 0.7,
+    "enabled": true,
+    "createdAt": "2026-08-08T17:15:40.267197+00:00"
+  },
+  {
+    "id": "c87d22e7-ac0e-43ec-9f6f-2fb185a360ab",
+    "name": "Smoke Test Source",
+    "type": "rss",
+    "priority": 10,
+    "reliability": 0.7,
+    "enabled": true,
+    "createdAt": "2026-08-08T17:31:42.675584+00:00"
+  }
+]

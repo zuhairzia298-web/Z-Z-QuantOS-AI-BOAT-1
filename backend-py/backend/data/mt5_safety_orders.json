@@ -1,0 +1,17 @@
+[
+  {
+    "id": "273f9693-a96a-4e3c-a1e2-c42bd3758e35",
+    "idempotency_key": "b774ffa4-b342-4847-bc8c-2c8c0a1e289a",
+    "correlation_id": "1c80bf8a-9164-4c97-bd27-8bc79ffe99db",
+    "symbol": "EURUSD",
+    "side": "buy",
+    "status": "filled",
+    "detail": {
+      "orderId": "e9c31a6b-7a23-486d-80c1-4fcd416c17bd",
+      "positionId": "122a62f1-7636-475a-93ee-39905d45625d"
+    },
+    "submitted_at": 1786197457297,
+    "timestamp": 1786197457299,
+    "createdAt": "2026-08-08T13:57:37.299259+00:00"
+  }
+]

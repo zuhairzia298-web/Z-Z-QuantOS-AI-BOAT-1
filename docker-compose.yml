@@ -1,0 +1,138 @@
+version: "3.9"
+
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: quantos-postgres
+    environment:
+      POSTGRES_USER: quantos
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-quantos}
+      POSTGRES_DB: quantos
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U quantos -d quantos"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    image: redis:7
+    container_name: quantos-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    container_name: quantos-backend
+    user: "10001:10001"
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./backend-py/backend/data:/app/backend-py/backend/data
+    environment:
+      ENVIRONMENT: production
+      PORT: 3001
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+      PYTHONUNBUFFERED: "1"
+      DATABASE_URL: postgresql+asyncpg://quantos:${POSTGRES_PASSWORD:-quantos}@postgres:5432/quantos
+      POSTGRES_ENABLED: "true"
+      REDIS_URL: redis://redis:6379/0
+      CELERY_ENABLED: "true"
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost:3001/api/health', timeout=5).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  celery-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile.celery
+    container_name: quantos-celery-worker
+    user: "10001:10001"
+    command: celery -A app.tasks.celery_app worker --loglevel=info
+    volumes:
+      - ./backend-py/backend/data:/app/backend-py/backend/data
+    environment:
+      ENVIRONMENT: production
+      DATABASE_URL: postgresql+asyncpg://quantos:${POSTGRES_PASSWORD:-quantos}@postgres:5432/quantos
+      POSTGRES_ENABLED: "true"
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+      CELERY_ENABLED: "true"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  celery-beat:
+    build:
+      context: .
+      dockerfile: Dockerfile.celery
+    container_name: quantos-celery-beat
+    user: "10001:10001"
+    command: celery -A app.tasks.celery_app beat --loglevel=info
+    volumes:
+      - ./backend-py/backend/data:/app/backend-py/backend/data
+    environment:
+      ENVIRONMENT: production
+      DATABASE_URL: postgresql+asyncpg://quantos:${POSTGRES_PASSWORD:-quantos}@postgres:5432/quantos
+      POSTGRES_ENABLED: "true"
+      REDIS_URL: redis://redis:6379/0
+      CELERY_BROKER_URL: redis://redis:6379/1
+      CELERY_RESULT_BACKEND: redis://redis:6379/2
+      CELERY_ENABLED: "true"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+      target: runtime
+    container_name: quantos-frontend
+    ports:
+      - "8080:80"
+    volumes:
+      - ./docker/nginx.compose.conf:/etc/nginx/conf.d/default.conf:ro
+    environment:
+      QUANTOS_STANDALONE: "false"
+    depends_on:
+      - backend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(0 if urllib.request.urlopen('http://localhost/', timeout=5).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+volumes:
+  pgdata:

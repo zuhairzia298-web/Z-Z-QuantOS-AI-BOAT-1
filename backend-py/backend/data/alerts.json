@@ -1,0 +1,72 @@
+[
+  {
+    "id": "b0f9b97d-6a33-4dc8-9984-5d58f8c16882",
+    "title": "TP hit: EURUSD",
+    "message": "Profit 0.0",
+    "type": "take_profit",
+    "severity": "info",
+    "channels": [
+      "web",
+      "push"
+    ],
+    "symbol": "EURUSD",
+    "timestamp": 1786204629902,
+    "read": false,
+    "delivered": {
+      "push": true
+    },
+    "createdAt": "2026-08-08T15:57:09.902614+00:00",
+    "updatedAt": "2026-08-08T15:57:09.903567+00:00"
+  },
+  {
+    "id": "eb564938-3e87-46bd-b771-ee6a4e1ffa12",
+    "title": "t",
+    "message": "m",
+    "type": "notification",
+    "severity": "info",
+    "channels": [
+      "web"
+    ],
+    "timestamp": 1786209292008,
+    "read": false,
+    "delivered": {
+      "web": true
+    },
+    "createdAt": "2026-08-08T17:14:52.008821+00:00",
+    "updatedAt": "2026-08-08T17:14:52.009442+00:00"
+  },
+  {
+    "id": "8bffdb67-7389-4aca-a980-2d3a486ba030",
+    "title": "t",
+    "message": "m",
+    "type": "notification",
+    "severity": "info",
+    "channels": [
+      "web"
+    ],
+    "timestamp": 1786209341469,
+    "read": false,
+    "delivered": {
+      "web": true
+    },
+    "createdAt": "2026-08-08T17:15:41.469495+00:00",
+    "updatedAt": "2026-08-08T17:15:41.470732+00:00"
+  },
+  {
+    "id": "5d7fa331-584f-42c7-bdac-9281965a7dde",
+    "title": "t",
+    "message": "m",
+    "type": "notification",
+    "severity": "info",
+    "channels": [
+      "web"
+    ],
+    "timestamp": 1786210304020,
+    "read": false,
+    "delivered": {
+      "web": true
+    },
+    "createdAt": "2026-08-08T17:31:44.020075+00:00",
+    "updatedAt": "2026-08-08T17:31:44.021266+00:00"
+  }
+]

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "a4a90a74-4b05-4440-9c12-a9a83e689131",
+    "name": "Gold Sentiment",
+    "provider_type": "free_local",
+    "model_name": "llama",
+    "system_prompt": "You judge gold news",
+    "voting_weight": 0.15,
+    "enabled": true,
+    "template": "",
+    "createdAt": 1786188794420
+  }
+]

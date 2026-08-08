@@ -1,0 +1,19 @@
+[
+  {
+    "id": "54cd735a-007c-4c96-ab1b-8136cba89146",
+    "passed": true,
+    "failedSuites": [],
+    "timestamp": 1786197517265,
+    "suites": [
+      "test_safety_gates.py",
+      "test_safety_e2e.py",
+      "test_strict_risk_policy.py",
+      "test_quality_gates.py",
+      "test_phase5_adapters.py",
+      "test_risk_analyzers.py"
+    ],
+    "generatedBy": "write_critical_test_marker",
+    "scope": "critical",
+    "createdAt": "2026-08-08T13:58:37.283051+00:00"
+  }
+]

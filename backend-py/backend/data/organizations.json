@@ -1,0 +1,24 @@
+[
+  {
+    "id": "org-1",
+    "name": "QuantOS Holdings",
+    "teams": [
+      "Algo Desk",
+      "Risk",
+      "Research"
+    ],
+    "plan": "enterprise",
+    "members": 12,
+    "createdAt": 1786205737636
+  },
+  {
+    "id": "org-2",
+    "name": "Trading Lab",
+    "teams": [
+      "Traders"
+    ],
+    "plan": "pro",
+    "members": 5,
+    "createdAt": 1786205737636
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "id": "trading-mode",
+    "mode": "EMERGENCY_STOP",
+    "state": {
+      "observations": 0,
+      "consecutive_losses": 0,
+      "daily_loss": 0.0,
+      "weekly_loss": 0.0,
+      "max_drawdown_pct": 0.0,
+      "max_daily_loss_pct": 5.0,
+      "max_weekly_loss_pct": 10.0,
+      "max_drawdown_limit_pct": 15.0,
+      "kill_switches": {
+        "market_data_stale": {
+          "active": true,
+          "detail": "no fresh quote in 30s",
+          "at": 1786114218274
+        }
+      },
+      "promotion_history": []
+    },
+    "profile": "conservative",
+    "schedules": [],
+    "createdAt": "2026-08-07T14:48:31.601696+00:00",
+    "updatedAt": "2026-08-07T14:50:18.275242+00:00"
+  }
+]

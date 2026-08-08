@@ -1,0 +1,19 @@
+[
+  {
+    "id": "capital-protection",
+    "shield_level": "GREEN",
+    "emergency_stop": false,
+    "emergency_reason": null,
+    "daily_locked": false,
+    "locked_date": null,
+    "recovery_active": false,
+    "fail_closed": [
+      "market-data-stale"
+    ],
+    "start_equity": null,
+    "peak_equity": null,
+    "history": [],
+    "createdAt": "2026-08-07T14:48:31.598637+00:00",
+    "updatedAt": "2026-08-08T17:21:15.721431+00:00"
+  }
+]

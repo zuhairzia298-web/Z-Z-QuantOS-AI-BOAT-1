@@ -1,0 +1,22 @@
+[
+  {
+    "id": "122a62f1-7636-475a-93ee-39905d45625d",
+    "symbol": "EURUSD",
+    "side": "buy",
+    "volume": 0.01,
+    "entryPrice": 1.15661,
+    "stopLoss": 1.07,
+    "takeProfit": 1.09,
+    "profit": 0.0,
+    "status": "closed",
+    "openedAt": 1786197457298,
+    "orderId": "e9c31a6b-7a23-486d-80c1-4fcd416c17bd",
+    "confidence": null,
+    "source": "test",
+    "createdAt": "2026-08-08T13:57:37.298902+00:00",
+    "updatedAt": "2026-08-08T15:57:09.901755+00:00",
+    "exitPrice": 1.09,
+    "closedAt": 1786204629901,
+    "closeReason": "take-profit"
+  }
+]

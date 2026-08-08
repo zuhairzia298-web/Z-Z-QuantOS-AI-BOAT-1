@@ -1,0 +1,42 @@
+[
+  {
+    "id": "b61ec3f7-df07-474a-b150-f46c5c0074b2",
+    "kind": "kill-switch",
+    "condition": "market_data_stale",
+    "detail": "no fresh quote in 30s",
+    "timestamp": 1786114218275,
+    "createdAt": "2026-08-07T14:50:18.275727+00:00"
+  },
+  {
+    "id": "fafab7f2-84d8-4f38-849c-3526c243a4df",
+    "kind": "pause",
+    "condition": "major_news_in_30m",
+    "detail": "paused until 1786118015437",
+    "timestamp": 1786115918610,
+    "createdAt": "2026-08-07T15:18:38.610087+00:00"
+  },
+  {
+    "id": "e9d3f7d7-85f5-429e-9365-8a465ddf8576",
+    "kind": "unpause",
+    "condition": "major_news_in_30m",
+    "detail": "window expired",
+    "timestamp": 1786118018911,
+    "createdAt": "2026-08-07T15:53:38.911878+00:00"
+  },
+  {
+    "id": "ea3213c6-c786-4f23-bd9e-4a4218fb26a4",
+    "kind": "pause",
+    "condition": "major_news_in_30m",
+    "detail": "paused until 1786143215437",
+    "timestamp": 1786141119021,
+    "createdAt": "2026-08-07T22:18:39.022110+00:00"
+  },
+  {
+    "id": "313803ba-528a-4c87-bbe0-101768e68563",
+    "kind": "unpause",
+    "condition": "major_news_in_30m",
+    "detail": "window expired",
+    "timestamp": 1786143219415,
+    "createdAt": "2026-08-07T22:53:39.415588+00:00"
+  }
+]
