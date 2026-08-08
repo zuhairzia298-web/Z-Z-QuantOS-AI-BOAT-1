@@ -187,37 +187,129 @@ def risk_reward(side, entry, stop, target):
     return _q(abs(target - entry) / risk, 2)
 
 
-def optimize_sltp(side, entry, smcs, atr, candles=None, min_rr=MIN_RR):
-    """Full dynamic SL/TP optimization.
+def _candidate_targets(side, entry, smcs):
+    """All structural targets on the profit side of entry, nearest-first.
 
-    Returns ``approved`` only when a structural SL exists, at least one
-    structural target exists, and the nearest target gives RR >= 1:2.
+    Combines liquidity pools (TP1 anchors) and unmitigated order blocks
+    (TP2 anchors) into one ordered ladder so the optimizer can walk outward
+    until the 1:2 risk/reward gate is satisfied.
+    """
+    entry = _D(entry)
+    candidates = []
+    for p in liquidity_pools(smcs, entry, side, limit=8):
+        candidates.append({"price": _D(p["price"]), "source": "liquidity_pool", "index": p.get("index")})
+    for ob in smcs.get("orderBlocks") or []:
+        if ob.get("mitigated"):
+            continue
+        zone = ob.get("zone") or []
+        if len(zone) != 2:
+            continue
+        price = _D(ob.get("price") or (zone[0] + zone[1]) / Decimal("2"))
+        if (side == "buy" and price > entry) or (side == "sell" and price < entry):
+            candidates.append({"price": price, "source": "unmitigated_order_block", "index": ob.get("index")})
+    if side == "buy":
+        candidates.sort(key=lambda t: t["price"])
+    else:
+        candidates.sort(key=lambda t: -t["price"])
+    return candidates
+
+
+def optimize_sltp(side, entry, smcs, atr, candles=None, min_rr=MIN_RR):
+    """Full dynamic SL/TP optimization with a guaranteed 1:2 R/R walk-out.
+
+    - SL stays structural (Order Block / liquidity-sweep wick + ATR buffer).
+    - Structural targets are walked outward (nearest liquidity pools and
+      unmitigated order blocks) and the nearest target that satisfies the
+      ``min_rr`` gate becomes TP1, so an approved setup always has
+      reward >= 2x risk. TP2 is the next structural target beyond TP1.
+    - Side ordering is enforced:
+          BUY  -> SL < Entry < TP1
+          SELL -> TP1 < Entry < SL
+    Returns ``approved: False`` with a reason when no structural SL, no
+    target, or no target within the R/R gate exists.
     """
     entry = _D(entry)
     sl = dynamic_stop_loss(side, entry, smcs, atr, candles=candles)
     if sl is None:
         return {"approved": False, "side": side, "reason": "no structural SL anchor (OB/sweep)"}
-    tps = dynamic_take_profit(side, entry, smcs)
-    if not tps["targets"]:
+
+    targets = _candidate_targets(side, entry, smcs)
+    if not targets:
         return {"approved": False, "side": side, "reason": "no structural TP anchor (liquidity pool / OB)",
                 "stopLoss": sl["stop"]}
 
-    nearest = tps["targets"][0]
-    rr = risk_reward(side, entry, sl["stop"], nearest["price"])
-    approved = rr >= _D(min_rr)
+    # Walk nearest -> farthest until the risk/reward gate is met.
+    chosen = None
+    best_rr = Decimal("0")
+    for t in targets:
+        rr = risk_reward(side, entry, sl["stop"], t["price"])
+        if rr > best_rr:
+            best_rr = rr
+        if rr >= _D(min_rr):
+            chosen = {"target": t, "rr": rr}
+            break
+
+    if chosen is None:
+        return {
+            "approved": False,
+            "side": side,
+            "entry": entry,
+            "stopLoss": sl["stop"],
+            "stopSource": sl["source"],
+            "stopAnchor": sl.get("anchor"),
+            "buffer": sl.get("buffer"),
+            "takeProfit": [_q(t["price"]) for t in targets],
+            "takeProfitDetail": targets,
+            "riskReward": _q(best_rr, 2),
+            "minRiskReward": _q(_D(min_rr)),
+            "reason": f"risk/reward {_q(best_rr, 2)} < {min_rr} (1:2 minimum)",
+        }
+
+    tp1 = chosen["target"]
+    tp2 = None
+    for t in targets:
+        if side == "buy" and t["price"] > tp1["price"]:
+            tp2 = t
+            break
+        if side == "sell" and t["price"] < tp1["price"]:
+            tp2 = t
+            break
+
+    take_profits = [_q(tp1["price"])]
+    take_profit_detail = [dict(tp1, tag="TP1")]
+    if tp2 is not None:
+        take_profits.append(_q(tp2["price"]))
+        take_profit_detail.append(dict(tp2, tag="TP2"))
+
+    # Side-ordering guard: structural levels must sit on the correct side.
+    valid_side = (side == "buy" and sl["stop"] < entry < tp1["price"]) or \
+                 (side == "sell" and tp1["price"] < entry < sl["stop"])
+    if not valid_side:
+        return {
+            "approved": False,
+            "side": side,
+            "entry": entry,
+            "stopLoss": sl["stop"],
+            "takeProfit": take_profits,
+            "takeProfitDetail": take_profit_detail,
+            "riskReward": chosen["rr"],
+            "minRiskReward": _q(_D(min_rr)),
+            "reason": "structural levels violate side ordering (SL/TP on wrong side of entry)",
+        }
+
     return {
-        "approved": approved,
+        "approved": True,
         "side": side,
         "entry": entry,
         "stopLoss": sl["stop"],
         "stopSource": sl["source"],
         "stopAnchor": sl.get("anchor"),
         "buffer": sl.get("buffer"),
-        "takeProfit": [t["price"] for t in tps["targets"]],
-        "takeProfitDetail": tps["targets"],
-        "riskReward": rr,
+        "takeProfit": take_profits,
+        "takeProfitDetail": take_profit_detail,
+        "riskReward": chosen["rr"],
         "minRiskReward": _q(_D(min_rr)),
-        "reason": "approved" if approved else f"risk/reward {rr} < {min_rr} (1:2 minimum)",
+        "reason": "approved",
     }
 
 

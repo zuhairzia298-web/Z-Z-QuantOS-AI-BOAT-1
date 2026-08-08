@@ -98,6 +98,12 @@ class TradingEngine:
         price = entry_price
         sl = order.get("stopLoss")
         tp = order.get("takeProfit")
+
+        from ..marketdata.instrument_specs import instrument_specs  # lazy: additive buffer
+        _, sl, tp, min_dist, adjusted = instrument_specs.enforce_stop_levels(symbol, order.get("side"), entry_price, sl, tp)
+        if adjusted:
+            logger.info(f"Stops buffer applied for {symbol}: {adjusted} (min_dist={min_dist})")
+
         notional = price * volume
         risk_amount = abs(price - sl) * volume if sl else 0
 

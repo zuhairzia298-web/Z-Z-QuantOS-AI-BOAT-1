@@ -38,5 +38,13 @@
     "detail": "window expired",
     "timestamp": 1786143219415,
     "createdAt": "2026-08-07T22:53:39.415588+00:00"
+  },
+  {
+    "id": "8d5be53f-469d-472a-b3f6-066af0713305",
+    "kind": "pause",
+    "condition": "major_news_in_30m",
+    "detail": "paused until 1786218815437",
+    "timestamp": 1786216719686,
+    "createdAt": "2026-08-08T19:18:39.686224+00:00"
   }
 ]
