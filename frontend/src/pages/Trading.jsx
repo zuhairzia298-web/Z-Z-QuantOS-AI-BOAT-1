@@ -136,7 +136,7 @@ export default function Trading() {
       <div className="grid grid-2">
         <Panel title="Recent Orders" sub="Order execution log">
           <table>
-            <thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Volume</th><th>Price</th><th>Status</th><th>Reason</th></tr></thead>
+            <thead><tr><th>Time</th><th>Symbol</th><th>Side</th><th>Volume</th><th>Price</th><th>Status</th></tr></thead>
             <tbody>
               {(orders || []).slice(0, 10).map((o) => (
                 <tr key={o.id}>
@@ -146,11 +146,6 @@ export default function Trading() {
                   <td>{o.volume}</td>
                   <td>{o.price}</td>
                   <td><Badge type={o.status === 'filled' ? 'buy' : o.status === 'rejected' ? 'sell' : 'neutral'}>{o.status}</Badge></td>
-                  <td>
-                    {o.status === 'rejected'
-                      ? <span className="muted" style={{ fontSize: 11 }} title={o.rejectReason}>{o.rejectReason || '—'}</span>
-                      : <span className="muted" style={{ fontSize: 11 }}>—</span>}
-                  </td>
                 </tr>
               ))}
             </tbody>

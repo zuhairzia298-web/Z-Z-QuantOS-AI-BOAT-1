@@ -8,14 +8,8 @@ tick_size, tick_value, pip_size, pip_value, contract_size, min/max volume,
 volume_step, stops_level, freeze_level, trading_sessions, market_status.
 """
 import time
-from decimal import Decimal, ROUND_HALF_UP
 
 from ...foundation.logger import logger
-
-
-def _dec(value):
-    """Safe Decimal conversion (floats are handled via str to avoid drift)."""
-    return Decimal(str(value))
 
 
 # Canonical spec per instrument. Fields:
@@ -233,76 +227,6 @@ class InstrumentSpecEngine:
         if dist < min_dist:
             return False, min_dist
         return True, min_dist
-
-    def min_stop_distance(self, symbol):
-        """Minimum broker stop distance (stops_level * point) for a symbol.
-
-        Returns a Decimal (0 when the spec is missing or stops_level is 0).
-        """
-        spec = self.get_spec(symbol)
-        if not spec or spec.get("stops_level") is None:
-            return Decimal(0)
-        return _dec(spec["stops_level"]) * _dec(spec["point"])
-
-    def enforce_stop_levels(self, symbol, side, entry, stop, take_profit):
-        """Push SL/TP outward so both are at least stops_level points from entry.
-
-        Uses Decimal math internally. Wrong-side or too-close stops are nudged
-        to the minimum broker distance to prevent 'Invalid Stops' rejections
-        from MT5. None values are preserved untouched.
-
-        Returns (ok, stop, take_profit, min_dist, adjusted) where:
-          - ok: always True for this buffer (wrong side is corrected, not fatal)
-          - stop / take_profit: possibly adjusted values (None preserved)
-          - min_dist: float minimum distance (0 if no spec / stops_level)
-          - adjusted: list of ("sl" | "tp", old, new) tuples actually moved
-        """
-        spec = self.get_spec(symbol)
-        min_dist = self.min_stop_distance(symbol)
-        if not spec or min_dist <= 0:
-            return True, stop, take_profit, 0.0, []
-        side = (side or "buy").lower()
-        digits = int(spec.get("digits", 5))
-        quantum = Decimal(1).scaleb(-digits)
-        entry = _dec(entry)
-
-        def quantize(value):
-            return float(value.quantize(quantum, rounding=ROUND_HALF_UP))
-
-        out_sl = stop
-        out_tp = take_profit
-        adjusted = []
-
-        if side == "buy":
-            # SL must sit at or below entry - min_dist; TP at or above entry + min_dist.
-            if stop is not None:
-                sl = _dec(stop)
-                limit = entry - min_dist
-                if sl > limit:
-                    out_sl = quantize(limit)
-                    adjusted.append(("sl", float(sl), out_sl))
-            if take_profit is not None:
-                tp = _dec(take_profit)
-                limit = entry + min_dist
-                if tp < limit:
-                    out_tp = quantize(limit)
-                    adjusted.append(("tp", float(tp), out_tp))
-        else:
-            # SELL: SL must sit at or above entry + min_dist; TP at or below entry - min_dist.
-            if stop is not None:
-                sl = _dec(stop)
-                limit = entry + min_dist
-                if sl < limit:
-                    out_sl = quantize(limit)
-                    adjusted.append(("sl", float(sl), out_sl))
-            if take_profit is not None:
-                tp = _dec(take_profit)
-                limit = entry - min_dist
-                if tp > limit:
-                    out_tp = quantize(limit)
-                    adjusted.append(("tp", float(tp), out_tp))
-
-        return True, out_sl, out_tp, float(min_dist), adjusted
 
     def spread_pips(self, symbol, spread):
         """Convert an absolute spread to pips for the instrument."""

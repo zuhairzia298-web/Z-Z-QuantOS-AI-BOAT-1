@@ -226,41 +226,5 @@
     "ttlMs": 3600000,
     "rememberedAt": 1786211030952,
     "createdAt": "2026-08-08T17:43:50.952747+00:00"
-  },
-  {
-    "id": "dde53b9d-49c8-441e-ba20-587901d49152",
-    "key": "symbol:XAUUSD",
-    "value": {
-      "decision": "buy",
-      "confidence": 0.69,
-      "time": 1786214616880
-    },
-    "ttlMs": 3600000,
-    "rememberedAt": 1786214616880,
-    "createdAt": "2026-08-08T18:43:36.880448+00:00"
-  },
-  {
-    "id": "4997bdbb-faf6-4c94-ada0-90e786ebbcb1",
-    "key": "symbol:EURUSD",
-    "value": {
-      "decision": "neutral",
-      "confidence": 0.57,
-      "time": 1786215991947
-    },
-    "ttlMs": 3600000,
-    "rememberedAt": 1786215991947,
-    "createdAt": "2026-08-08T19:06:31.947525+00:00"
-  },
-  {
-    "id": "30fe29ca-dba0-4d26-adfe-74c29fc33b63",
-    "key": "symbol:EURUSD",
-    "value": {
-      "decision": "neutral",
-      "confidence": 0.57,
-      "time": 1786215993335
-    },
-    "ttlMs": 3600000,
-    "rememberedAt": 1786215993335,
-    "createdAt": "2026-08-08T19:06:33.335324+00:00"
   }
 ]

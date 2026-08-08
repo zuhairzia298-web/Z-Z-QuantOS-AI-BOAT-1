@@ -8,7 +8,6 @@ import Technical from './pages/Technical.jsx';
 import SmartMoney from './pages/SmartMoney.jsx';
 import AIDecision from './pages/AIDecision.jsx';
 import Agents from './pages/Agents.jsx';
-import TradingControl from './pages/TradingControl.jsx';
 import Trading from './pages/Trading.jsx';
 import Portfolio from './pages/Portfolio.jsx';
 import Backtest from './pages/Backtest.jsx';
@@ -25,7 +24,6 @@ import Connections from './pages/Connections.jsx';
 
 const NAV = [
   { section: 'Command Center', items: [
-    { path: '/trading-control', label: 'Trading Control', icon: '◈', batch: 'B13' },
     { path: '/', label: 'Live Dashboard', icon: '◈', batch: 'B01-02' }
   ]},
   { section: 'Intelligence', items: [
@@ -40,8 +38,7 @@ const NAV = [
     { path: '/smc', label: 'Smart Money', icon: '◭', batch: 'B09' }
   ]},
   { section: 'AI', items: [
-    { path: '/ai', label: 'AI Decision Center', icon: '✦', batch: 'B07' },
-    { path: '/agents', label: 'AI Agents', icon: '✧', batch: 'B07' }
+    { path: '/ai', label: 'AI Decision Center', icon: '✦', batch: 'B07' }
   ]},
   { section: 'Execution', items: [
     { path: '/trading', label: 'Trading Engine + MT5', icon: '⇄', batch: 'B12-22' },
@@ -120,7 +117,6 @@ export default function App() {
   const { pathname } = useLocation();
   const titles = {
     '/': 'Live Dashboard · Enterprise Command Center',
-    '/trading-control': 'Trading Control · Mode & Risk Override',
     '/news': 'News Intelligence Terminal',
     '/economic': 'Economic Calendar Intelligence',
     '/macro': 'Macro Intelligence',
@@ -129,7 +125,6 @@ export default function App() {
     '/technical': 'Enterprise Technical Analysis Engine',
     '/smc': 'Smart Money Concepts',
     '/ai': 'AI Decision Center · Multi-Agent Consensus',
-    '/agents': 'AI Agents Management · Core & Custom Consensus',
     '/trading': 'Trading Engine & MT5 Integration',
     '/portfolio': 'Portfolio Management',
     '/backtest': 'Backtesting & Strategy Validation',
@@ -159,8 +154,6 @@ export default function App() {
             <Route path="/technical" element={<Technical />} />
             <Route path="/smc" element={<SmartMoney />} />
             <Route path="/ai" element={<AIDecision />} />
-            <Route path="/agents" element={<Agents />} />
-            <Route path="/trading-control" element={<TradingControl />} />
             <Route path="/trading" element={<Trading />} />
             <Route path="/portfolio" element={<Portfolio />} />
             <Route path="/backtest" element={<Backtest />} />

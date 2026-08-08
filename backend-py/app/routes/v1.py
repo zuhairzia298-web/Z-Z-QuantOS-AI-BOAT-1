@@ -20,7 +20,7 @@ router = APIRouter()
 
 class CustomAgentIn(BaseModel):
     name: str = Field(..., min_length=1, max_length=80)
-    provider_type: str = Field("free_local", pattern="^(free_local|paid_openai|paid_anthropic|paid_gemini|paid_deepseek|custom_http)$")
+    provider_type: str = Field("free_local", pattern="^(free_local|paid_openai|paid_anthropic)$")
     model_name: str = Field("", max_length=120)
     system_prompt: str = Field("", max_length=8000)
     voting_weight: float = Field(0.10, ge=0.0, le=0.20)

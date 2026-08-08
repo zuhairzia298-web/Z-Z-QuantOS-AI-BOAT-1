@@ -13,20 +13,5 @@
     "submitted_at": 1786197457297,
     "timestamp": 1786197457299,
     "createdAt": "2026-08-08T13:57:37.299259+00:00"
-  },
-  {
-    "id": "040fb46a-3bfa-429e-a46e-dcc81f24cf40",
-    "idempotency_key": "d873aa36-6860-4f13-bbec-feb4700c4b2c",
-    "correlation_id": "74f1e616-e168-421b-aa4a-4af3a014c455",
-    "symbol": "XAUUSD",
-    "side": "buy",
-    "status": "filled",
-    "detail": {
-      "orderId": "5800662f-d3f9-47fb-9c1d-7712b63bdfc2",
-      "positionId": "86e8d59f-f982-4d55-9c6d-24457114bdd0"
-    },
-    "submitted_at": 1786216417624,
-    "timestamp": 1786216417631,
-    "createdAt": "2026-08-08T19:13:37.631179+00:00"
   }
 ]

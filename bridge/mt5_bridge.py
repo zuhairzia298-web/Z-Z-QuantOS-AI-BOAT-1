@@ -31,7 +31,6 @@ Then in the QuantOS backend set:
 import json
 import os
 import time
-from decimal import Decimal, ROUND_HALF_UP
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 try:
@@ -210,45 +209,6 @@ def history_payload(limit=100):
     return out
 
 
-def _enforce_stops_level(info, side, price, sl, tp):
-    """Push SL/TP to at least broker stops_level points from the current price.
-
-    Uses the live symbol_info.trade_stops_level / symbol_info.point so orders
-    never reach MT5 with 'Invalid Stops' (SL/TP too close to the market).
-    Decimal math, rounded to the symbol's digits. None values pass through.
-    """
-    stops_level = int(getattr(info, "trade_stops_level", 0) or 0)
-    if stops_level <= 0:
-        return sl, tp
-    point = Decimal(str(getattr(info, "point", 0) or 0))
-    if point <= 0:
-        return sl, tp
-    digits = int(getattr(info, "digits", 5) or 5)
-    quantum = Decimal(1).scaleb(-digits)
-    min_dist = point * stops_level
-    entry = Decimal(str(price))
-    side = (side or "buy").lower()
-
-    def quantize(value):
-        return float(value.quantize(quantum, rounding=ROUND_HALF_UP))
-
-    if side == "buy":
-        if sl and sl > 0:
-            if entry - Decimal(str(sl)) < min_dist:
-                sl = quantize(entry - min_dist)
-        if tp and tp > 0:
-            if Decimal(str(tp)) - entry < min_dist:
-                tp = quantize(entry + min_dist)
-    else:
-        if sl and sl > 0:
-            if Decimal(str(sl)) - entry < min_dist:
-                sl = quantize(entry + min_dist)
-        if tp and tp > 0:
-            if entry - Decimal(str(tp)) < min_dist:
-                tp = quantize(entry - min_dist)
-    return sl, tp
-
-
 def place_order(order):
     if not ensure_connected():
         return {"ok": False, "error": "not connected"}
@@ -262,17 +222,12 @@ def place_order(order):
     info = mt5.symbol_info(symbol)
     if info is None:
         return {"ok": False, "error": f"symbol {symbol} not found on account"}
-    tick = mt5.symbol_info_tick(symbol)
-    if tick is None:
-        return {"ok": False, "error": f"no live tick for {symbol}"}
-    price = tick.ask if side == "buy" else tick.bid
-    sl, tp = _enforce_stops_level(info, side, price, sl, tp)
     request = {
         "action": mt5.TRADE_ACTION_DEAL,
         "symbol": symbol,
         "volume": volume,
         "type": mt5.ORDER_TYPE_BUY if side == "buy" else mt5.ORDER_TYPE_SELL,
-        "price": price,
+        "price": mt5.symbol_info_tick(symbol).ask if side == "buy" else mt5.symbol_info_tick(symbol).bid,
         "sl": sl or 0.0,
         "tp": tp or 0.0,
         "deviation": int(os.getenv("MT5_DEVIATION", "50")),
